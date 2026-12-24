@@ -1,6 +1,6 @@
 ﻿{
   "schemaVersion": 3,
-  "updated": "2026-12-24T20:38:02+01:00",
+  "updated": "2026-12-25T00:13:38+01:00",
   "challenges": [
     {
       "id": 1,
@@ -4037,7 +4037,7 @@
           "vehicleId": 1947909519,
           "vehicleClassName": "Formula Ultimate Hybrid Gen3",
           "vehicleYear": 2024,
-          "rank": 5795,
+          "rank": 5797,
           "score": 75256,
           "time": "01:15.256",
           "board": "cars2_autoevent_12773_2816254725_0_0",
@@ -4059,7 +4059,7 @@
           "vehicleId": 1948072701,
           "vehicleClassName": "Formula V8 Gen3",
           "vehicleYear": 2011,
-          "rank": 1041,
+          "rank": 1042,
           "score": 75780,
           "time": "01:15.780",
           "board": "cars2_autoevent_4673_2816254725_0_0",
@@ -4147,7 +4147,7 @@
           "vehicleId": 1353949246,
           "vehicleClassName": "GT3",
           "vehicleYear": 2016,
-          "rank": 5389,
+          "rank": 5391,
           "score": 96219,
           "time": "01:36.219",
           "board": "cars2_autoevent_4704_2816254725_0_0",
@@ -4235,7 +4235,7 @@
           "vehicleId": 1368036017,
           "vehicleClassName": "Procar",
           "vehicleYear": 1979,
-          "rank": 269,
+          "rank": 270,
           "score": 106007,
           "time": "01:46.007",
           "board": "cars2_autoevent_4702_2816254725_0_0",
@@ -5734,7 +5734,7 @@
           "vehicleId": 1697202411,
           "vehicleClassName": "Formula V10 Gen2",
           "vehicleYear": 2001,
-          "rank": 898,
+          "rank": 899,
           "score": 88615,
           "time": "01:28.615",
           "board": "cars2_autoevent_480_2355862379_0_0",
@@ -8274,6 +8274,10 @@
           "friends": 1
         },
         {
+          "board": "cars2_autoevent_10201_1063112912_0_0",
+          "friends": 1
+        },
+        {
           "board": "cars2_autoevent_10223_1063112912_0_0",
           "friends": 1
         },
@@ -8282,13 +8286,8 @@
           "friends": 1
         }
       ],
-      "boardErrors": [
-        {
-          "board": "cars2_autoevent_10201_1063112912_0_0",
-          "status": "download-timeout"
-        }
-      ],
-      "scanStatus": "partial",
+      "boardErrors": [],
+      "scanStatus": "ok",
       "catalogBoards": 103,
       "friendsBoardsChecked": 101,
       "catalogBoardsPending": 2,
@@ -8403,6 +8402,28 @@
           "boardA": 16271,
           "boardB": 1063112912,
           "mergedRank": 3
+        },
+        {
+          "steamId": "76561198012880510",
+          "driver": "pancar LBC",
+          "vehicleHash": -1396331646,
+          "vehicle": "Lamborghini Miura SV",
+          "vehicleClass": "TC60S",
+          "vehicleContent": "DLC",
+          "vehicleDlc": true,
+          "vehicleDlcName": "Lamborghini Dream Pack Pt.2",
+          "catalogMatched": true,
+          "vehicleHashResolvedAs": -1396331646,
+          "vehicleId": 2898635650,
+          "vehicleClassName": "Vintage Cars - Tier 1",
+          "vehicleYear": 1971,
+          "rank": 3,
+          "score": 137222,
+          "time": "02:17.222",
+          "board": "cars2_autoevent_10201_1063112912_0_0",
+          "boardA": 10201,
+          "boardB": 1063112912,
+          "mergedRank": 4
         },
         {
           "steamId": "76561198012880510",
@@ -10979,7 +11000,7 @@
           "vehicleDlcName": "Endurance Pack Pt.3",
           "catalogMatched": true,
           "vehicleHashResolvedAs": 1327147786,
-          "rank": 191,
+          "rank": 192,
           "score": 109588,
           "time": "01:49.588",
           "board": "cars2_autoevent_18472_2995420810_0_0",
@@ -11072,7 +11093,7 @@
           "vehicleId": 1327147786,
           "vehicleClassName": "GT3 Gen2",
           "vehicleYear": 2024,
-          "rank": 191,
+          "rank": 192,
           "score": 109588,
           "time": "01:49.588",
           "board": "cars2_autoevent_18472_2995420810_0_0",
@@ -58308,15 +58329,15 @@
   "collector": {
     "version": "5.5.11",
     "mode": "ultra",
-    "elapsedSeconds": 108.2,
+    "elapsedSeconds": 93.7,
     "boardsScanned": 180,
-    "boardsOk": 179,
+    "boardsOk": 180,
     "boardsNotFound": 0,
     "boardsEmptyFriends": 7,
     "tracksNeedDiscovery": [],
     "tracksNeedCatalog": [],
-    "rawFriendEntries": 209,
-    "errors": 1,
+    "rawFriendEntries": 210,
+    "errors": 0,
     "catalogVehicles": 282,
     "unknownVehicles": 0
   }
