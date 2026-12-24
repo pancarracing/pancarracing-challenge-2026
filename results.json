@@ -1,6 +1,6 @@
 ﻿{
   "schemaVersion": 3,
-  "updated": "2026-12-17T17:06:48+01:00",
+  "updated": "2026-12-17T17:09:32+01:00",
   "challenges": [
     {
       "id": 1,
@@ -19,8 +19,8 @@
       ],
       "allPolicy": "",
       "board": "cars2_autoevent_6735_612695202_0_0",
-      "boardsScanned": 3,
-      "scanMode": "ultra",
+      "boardsScanned": 101,
+      "scanMode": "catalog",
       "activeBoards": [
         {
           "board": "cars2_autoevent_6735_612695202_0_0",
@@ -372,15 +372,23 @@
       ],
       "allPolicy": "",
       "board": "cars2_autoevent_7066_884472481_0_0",
-      "boardsScanned": 7,
-      "scanMode": "ultra",
+      "boardsScanned": 101,
+      "scanMode": "catalog",
       "activeBoards": [
+        {
+          "board": "cars2_autoevent_7034_884472481_0_0",
+          "friends": 1
+        },
+        {
+          "board": "cars2_autoevent_7065_884472481_0_0",
+          "friends": 1
+        },
         {
           "board": "cars2_autoevent_7066_884472481_0_0",
           "friends": 3
         },
         {
-          "board": "cars2_autoevent_7065_884472481_0_0",
+          "board": "cars2_autoevent_7067_884472481_0_0",
           "friends": 1
         },
         {
@@ -388,19 +396,11 @@
           "friends": 1
         },
         {
-          "board": "cars2_autoevent_19017_884472481_0_0",
-          "friends": 1
-        },
-        {
-          "board": "cars2_autoevent_7034_884472481_0_0",
-          "friends": 1
-        },
-        {
-          "board": "cars2_autoevent_7067_884472481_0_0",
-          "friends": 1
-        },
-        {
           "board": "cars2_autoevent_12843_884472481_0_0",
+          "friends": 1
+        },
+        {
+          "board": "cars2_autoevent_19017_884472481_0_0",
           "friends": 1
         }
       ],
@@ -862,16 +862,16 @@
       "allClasses": [],
       "allPolicy": "",
       "board": "cars2_autoevent_733_1534602052_0_0",
-      "boardsScanned": 3,
-      "scanMode": "ultra",
+      "boardsScanned": 99,
+      "scanMode": "catalog",
       "activeBoards": [
-        {
-          "board": "cars2_autoevent_733_1534602052_0_0",
-          "friends": 3
-        },
         {
           "board": "cars2_autoevent_732_1534602052_0_0",
           "friends": 1
+        },
+        {
+          "board": "cars2_autoevent_733_1534602052_0_0",
+          "friends": 3
         },
         {
           "board": "cars2_autoevent_18045_1534602052_0_0",
@@ -1241,8 +1241,8 @@
       ],
       "allPolicy": "",
       "board": "cars2_autoevent_4526_3826312417_0_0",
-      "boardsScanned": 4,
-      "scanMode": "ultra",
+      "boardsScanned": 101,
+      "scanMode": "catalog",
       "activeBoards": [
         {
           "board": "cars2_autoevent_4526_3826312417_0_0",
@@ -1253,20 +1253,20 @@
           "friends": 2
         },
         {
-          "board": "cars2_autoevent_15020_3826312417_0_0",
-          "friends": 2
-        },
-        {
           "board": "cars2_autoevent_4571_3826312417_0_0",
           "friends": 1
+        },
+        {
+          "board": "cars2_autoevent_15020_3826312417_0_0",
+          "friends": 2
         }
       ],
       "boardErrors": [],
       "scanStatus": "ok",
-      "catalogBoards": 101,
+      "catalogBoards": 100,
       "friendsBoardsChecked": 100,
-      "catalogBoardsPending": 1,
-      "catalogCoverageComplete": false,
+      "catalogBoardsPending": 0,
+      "catalogCoverageComplete": true,
       "completeSteamCatalogVerified": false,
       "results": [
         {
@@ -1624,8 +1624,8 @@
       ],
       "allPolicy": "",
       "board": "cars2_autoevent_9873_4186114222_0_0",
-      "boardsScanned": 2,
-      "scanMode": "ultra",
+      "boardsScanned": 99,
+      "scanMode": "catalog",
       "activeBoards": [
         {
           "board": "cars2_autoevent_9873_4186114222_0_0",
@@ -1877,27 +1877,11 @@
       ],
       "allPolicy": "",
       "board": "cars2_autoevent_15482_701322116_0_0",
-      "boardsScanned": 7,
-      "scanMode": "ultra",
+      "boardsScanned": 100,
+      "scanMode": "catalog",
       "activeBoards": [
         {
-          "board": "cars2_autoevent_15482_701322116_0_0",
-          "friends": 2
-        },
-        {
           "board": "cars2_autoevent_15475_701322116_0_0",
-          "friends": 1
-        },
-        {
-          "board": "cars2_autoevent_15489_701322116_0_0",
-          "friends": 1
-        },
-        {
-          "board": "cars2_autoevent_19071_701322116_0_0",
-          "friends": 1
-        },
-        {
-          "board": "cars2_autoevent_15508_701322116_0_0",
           "friends": 1
         },
         {
@@ -1905,7 +1889,23 @@
           "friends": 1
         },
         {
+          "board": "cars2_autoevent_15482_701322116_0_0",
+          "friends": 2
+        },
+        {
+          "board": "cars2_autoevent_15489_701322116_0_0",
+          "friends": 1
+        },
+        {
           "board": "cars2_autoevent_15491_701322116_0_0",
+          "friends": 1
+        },
+        {
+          "board": "cars2_autoevent_15508_701322116_0_0",
+          "friends": 1
+        },
+        {
+          "board": "cars2_autoevent_19071_701322116_0_0",
           "friends": 1
         }
       ],
@@ -2295,11 +2295,15 @@
       ],
       "allPolicy": "",
       "board": "cars2_autoevent_10325_2134032188_0_0",
-      "boardsScanned": 4,
-      "scanMode": "ultra",
+      "boardsScanned": 102,
+      "scanMode": "catalog",
       "activeBoards": [
         {
           "board": "cars2_autoevent_10325_2134032188_0_0",
+          "friends": 1
+        },
+        {
+          "board": "cars2_autoevent_10351_2134032188_0_0",
           "friends": 1
         },
         {
@@ -2309,18 +2313,14 @@
         {
           "board": "cars2_autoevent_10366_2134032188_0_0",
           "friends": 2
-        },
-        {
-          "board": "cars2_autoevent_10351_2134032188_0_0",
-          "friends": 1
         }
       ],
       "boardErrors": [],
       "scanStatus": "ok",
-      "catalogBoards": 102,
+      "catalogBoards": 101,
       "friendsBoardsChecked": 101,
-      "catalogBoardsPending": 1,
-      "catalogCoverageComplete": false,
+      "catalogBoardsPending": 0,
+      "catalogCoverageComplete": true,
       "completeSteamCatalogVerified": false,
       "results": [
         {
@@ -2631,8 +2631,8 @@
       ],
       "allPolicy": "",
       "board": "cars2_autoevent_7647_4202898090_0_0",
-      "boardsScanned": 4,
-      "scanMode": "ultra",
+      "boardsScanned": 101,
+      "scanMode": "catalog",
       "activeBoards": [
         {
           "board": "cars2_autoevent_7647_4202898090_0_0",
@@ -3004,8 +3004,8 @@
       ],
       "allPolicy": "",
       "board": "cars2_autoevent_12208_1060182346_0_0",
-      "boardsScanned": 5,
-      "scanMode": "ultra",
+      "boardsScanned": 101,
+      "scanMode": "catalog",
       "activeBoards": [
         {
           "board": "cars2_autoevent_12208_1060182346_0_0",
@@ -3511,8 +3511,8 @@
       ],
       "allPolicy": "",
       "board": "cars2_autoevent_1052_799677855_0_0",
-      "boardsScanned": 2,
-      "scanMode": "ultra",
+      "boardsScanned": 101,
+      "scanMode": "catalog",
       "activeBoards": [
         {
           "board": "cars2_autoevent_1052_799677855_0_0",
@@ -3750,11 +3750,23 @@
       "allClasses": [],
       "allPolicy": "",
       "board": "cars2_autoevent_12355_2816254725_0_0",
-      "boardsScanned": 9,
-      "scanMode": "ultra",
+      "boardsScanned": 101,
+      "scanMode": "catalog",
       "activeBoards": [
         {
-          "board": "cars2_autoevent_4723_2816254725_0_0",
+          "board": "cars2_autoevent_4673_2816254725_0_0",
+          "friends": 1
+        },
+        {
+          "board": "cars2_autoevent_4699_2816254725_0_0",
+          "friends": 1
+        },
+        {
+          "board": "cars2_autoevent_4700_2816254725_0_0",
+          "friends": 1
+        },
+        {
+          "board": "cars2_autoevent_4702_2816254725_0_0",
           "friends": 1
         },
         {
@@ -3762,20 +3774,24 @@
           "friends": 1
         },
         {
-          "board": "cars2_autoevent_12355_2816254725_0_0",
-          "friends": 3
+          "board": "cars2_autoevent_4723_2816254725_0_0",
+          "friends": 1
         },
         {
-          "board": "cars2_autoevent_12774_2816254725_0_0",
-          "friends": 2
+          "board": "cars2_autoevent_4728_2816254725_0_0",
+          "friends": 1
+        },
+        {
+          "board": "cars2_autoevent_12355_2816254725_0_0",
+          "friends": 3
         },
         {
           "board": "cars2_autoevent_12773_2816254725_0_0",
           "friends": 4
         },
         {
-          "board": "cars2_autoevent_4673_2816254725_0_0",
-          "friends": 1
+          "board": "cars2_autoevent_12774_2816254725_0_0",
+          "friends": 2
         },
         {
           "board": "cars2_autoevent_16676_2816254725_0_0",
@@ -3783,10 +3799,6 @@
         },
         {
           "board": "cars2_autoevent_18810_2816254725_0_0",
-          "friends": 1
-        },
-        {
-          "board": "cars2_autoevent_4699_2816254725_0_0",
           "friends": 1
         }
       ],
@@ -4144,6 +4156,28 @@
           "mergedRank": 10
         },
         {
+          "steamId": "76561198012880510",
+          "driver": "pancar LBC",
+          "vehicleHash": 1025465700,
+          "vehicle": "Maserati GT2 Stradale",
+          "vehicleClass": "Supercars",
+          "vehicleContent": "DLC",
+          "vehicleDlc": true,
+          "vehicleDlcName": "Supercars Pt.2",
+          "catalogMatched": true,
+          "vehicleHashResolvedAs": 1025465700,
+          "vehicleId": 1025465700,
+          "vehicleClassName": "Supercars",
+          "vehicleYear": 2024,
+          "rank": 97,
+          "score": 103063,
+          "time": "01:43.063",
+          "board": "cars2_autoevent_4728_2816254725_0_0",
+          "boardA": 4728,
+          "boardB": 2816254725,
+          "mergedRank": 11
+        },
+        {
           "steamId": "76561198089049981",
           "driver": "dr.slimm",
           "vehicleHash": -959185748,
@@ -4163,7 +4197,7 @@
           "board": "cars2_autoevent_12774_2816254725_0_0",
           "boardA": 12774,
           "boardB": 2816254725,
-          "mergedRank": 11
+          "mergedRank": 12
         },
         {
           "steamId": "76561198012880510",
@@ -4185,7 +4219,29 @@
           "board": "cars2_autoevent_4723_2816254725_0_0",
           "boardA": 4723,
           "boardB": 2816254725,
-          "mergedRank": 12
+          "mergedRank": 13
+        },
+        {
+          "steamId": "76561198012880510",
+          "driver": "pancar LBC",
+          "vehicleHash": 1368036017,
+          "vehicle": "BMW M1 Procar",
+          "vehicleClass": "Procar",
+          "vehicleContent": "BASE/FREE",
+          "vehicleDlc": false,
+          "vehicleDlcName": "",
+          "catalogMatched": true,
+          "vehicleHashResolvedAs": 1368036017,
+          "vehicleId": 1368036017,
+          "vehicleClassName": "Procar",
+          "vehicleYear": 1979,
+          "rank": 269,
+          "score": 106007,
+          "time": "01:46.007",
+          "board": "cars2_autoevent_4702_2816254725_0_0",
+          "boardA": 4702,
+          "boardB": 2816254725,
+          "mergedRank": 14
         },
         {
           "steamId": "76561198012880510",
@@ -4207,7 +4263,29 @@
           "board": "cars2_autoevent_12774_2816254725_0_0",
           "boardA": 12774,
           "boardB": 2816254725,
-          "mergedRank": 13
+          "mergedRank": 15
+        },
+        {
+          "steamId": "76561198012880510",
+          "driver": "pancar LBC",
+          "vehicleHash": 1818602836,
+          "vehicle": "MINI Cooper JCW",
+          "vehicleClass": "MiniChallenge",
+          "vehicleContent": "BASE/FREE",
+          "vehicleDlc": false,
+          "vehicleDlcName": "",
+          "catalogMatched": true,
+          "vehicleHashResolvedAs": 1818602836,
+          "vehicleId": 1818602836,
+          "vehicleClassName": "Mini JCW UK",
+          "vehicleYear": 2020,
+          "rank": 681,
+          "score": 107703,
+          "time": "01:47.703",
+          "board": "cars2_autoevent_4700_2816254725_0_0",
+          "boardA": 4700,
+          "boardB": 2816254725,
+          "mergedRank": 16
         },
         {
           "steamId": "76561198012880510",
@@ -4229,7 +4307,7 @@
           "board": "cars2_autoevent_4699_2816254725_0_0",
           "boardA": 4699,
           "boardB": 2816254725,
-          "mergedRank": 14
+          "mergedRank": 17
         },
         {
           "steamId": "76561198012880510",
@@ -4251,7 +4329,7 @@
           "board": "cars2_autoevent_16676_2816254725_0_0",
           "boardA": 16676,
           "boardB": 2816254725,
-          "mergedRank": 15
+          "mergedRank": 18
         },
         {
           "steamId": "76561198012880510",
@@ -4531,8 +4609,8 @@
       "allClasses": [],
       "allPolicy": "",
       "board": "cars2_autoevent_12559_775712153_0_0",
-      "boardsScanned": 5,
-      "scanMode": "ultra",
+      "boardsScanned": 103,
+      "scanMode": "catalog",
       "activeBoards": [
         {
           "board": "cars2_autoevent_9167_775712153_0_0",
@@ -4557,10 +4635,10 @@
       ],
       "boardErrors": [],
       "scanStatus": "ok",
-      "catalogBoards": 103,
+      "catalogBoards": 101,
       "friendsBoardsChecked": 101,
-      "catalogBoardsPending": 2,
-      "catalogCoverageComplete": false,
+      "catalogBoardsPending": 0,
+      "catalogCoverageComplete": true,
       "completeSteamCatalogVerified": false,
       "results": [
         {
@@ -4686,7 +4764,7 @@
           "vehicleId": 2809649017,
           "vehicleClassName": "Formula V10 Gen3",
           "vehicleYear": 2005,
-          "rank": 316,
+          "rank": 317,
           "score": 109880,
           "time": "01:49.880",
           "board": "cars2_autoevent_19155_775712153_0_0",
@@ -4708,7 +4786,7 @@
           "vehicleId": 2809649017,
           "vehicleClassName": "Formula V10 Gen3",
           "vehicleYear": 2005,
-          "rank": 377,
+          "rank": 378,
           "score": 110500,
           "time": "01:50.500",
           "board": "cars2_autoevent_19155_775712153_0_0",
@@ -4968,19 +5046,11 @@
       "allClasses": [],
       "allPolicy": "",
       "board": "cars2_autoevent_12203_2249037056_0_0",
-      "boardsScanned": 5,
-      "scanMode": "ultra",
+      "boardsScanned": 102,
+      "scanMode": "catalog",
       "activeBoards": [
         {
           "board": "cars2_autoevent_2102_2249037056_0_0",
-          "friends": 1
-        },
-        {
-          "board": "cars2_autoevent_12699_2249037056_0_0",
-          "friends": 4
-        },
-        {
-          "board": "cars2_autoevent_16011_2249037056_0_0",
           "friends": 1
         },
         {
@@ -4990,14 +5060,22 @@
         {
           "board": "cars2_autoevent_12203_2249037056_0_0",
           "friends": 2
+        },
+        {
+          "board": "cars2_autoevent_12699_2249037056_0_0",
+          "friends": 4
+        },
+        {
+          "board": "cars2_autoevent_16011_2249037056_0_0",
+          "friends": 1
         }
       ],
       "boardErrors": [],
       "scanStatus": "ok",
-      "catalogBoards": 102,
+      "catalogBoards": 101,
       "friendsBoardsChecked": 101,
-      "catalogBoardsPending": 1,
-      "catalogCoverageComplete": false,
+      "catalogBoardsPending": 0,
+      "catalogCoverageComplete": true,
       "completeSteamCatalogVerified": false,
       "results": [
         {
@@ -5465,8 +5543,8 @@
       "allClasses": [],
       "allPolicy": "",
       "board": "cars2_autoevent_12161_2355862379_0_0",
-      "boardsScanned": 13,
-      "scanMode": "ultra",
+      "boardsScanned": 101,
+      "scanMode": "catalog",
       "activeBoards": [
         {
           "board": "cars2_autoevent_469_2355862379_0_0",
@@ -5478,6 +5556,10 @@
         },
         {
           "board": "cars2_autoevent_480_2355862379_0_0",
+          "friends": 1
+        },
+        {
+          "board": "cars2_autoevent_491_2355862379_0_0",
           "friends": 1
         },
         {
@@ -5501,6 +5583,10 @@
           "friends": 1
         },
         {
+          "board": "cars2_autoevent_528_2355862379_0_0",
+          "friends": 1
+        },
+        {
           "board": "cars2_autoevent_12161_2355862379_0_0",
           "friends": 1
         },
@@ -5514,10 +5600,6 @@
         },
         {
           "board": "cars2_autoevent_18033_2355862379_0_0",
-          "friends": 1
-        },
-        {
-          "board": "cars2_autoevent_491_2355862379_0_0",
           "friends": 1
         }
       ],
@@ -5861,6 +5943,28 @@
         {
           "steamId": "76561198012880510",
           "driver": "pancar LBC",
+          "vehicleHash": -615502661,
+          "vehicle": "Aston Martin Valkyrie",
+          "vehicleClass": "Hypercars",
+          "vehicleContent": "DLC",
+          "vehicleDlc": true,
+          "vehicleDlcName": "Supercars Pt.2",
+          "catalogMatched": true,
+          "vehicleHashResolvedAs": -615502661,
+          "vehicleId": 3679464635,
+          "vehicleClassName": "Hypercars",
+          "vehicleYear": 2021,
+          "rank": 50,
+          "score": 114239,
+          "time": "01:54.239",
+          "board": "cars2_autoevent_528_2355862379_0_0",
+          "boardA": 528,
+          "boardB": 2355862379,
+          "mergedRank": 14
+        },
+        {
+          "steamId": "76561198012880510",
+          "driver": "pancar LBC",
           "vehicleHash": -844211966,
           "vehicle": "Copa Uno",
           "vehicleClass": "CopaUno",
@@ -5878,7 +5982,7 @@
           "board": "cars2_autoevent_474_2355862379_0_0",
           "boardA": 474,
           "boardB": 2355862379,
-          "mergedRank": 14
+          "mergedRank": 15
         },
         {
           "steamId": "76561198012880510",
@@ -6196,19 +6300,19 @@
       "allClasses": [],
       "allPolicy": "",
       "board": "cars2_autoevent_12359_2590843191_0_0",
-      "boardsScanned": 4,
-      "scanMode": "ultra",
+      "boardsScanned": 101,
+      "scanMode": "catalog",
       "activeBoards": [
         {
           "board": "cars2_autoevent_4810_2590843191_0_0",
           "friends": 1
         },
         {
-          "board": "cars2_autoevent_4870_2590843191_0_0",
+          "board": "cars2_autoevent_4861_2590843191_0_0",
           "friends": 1
         },
         {
-          "board": "cars2_autoevent_4861_2590843191_0_0",
+          "board": "cars2_autoevent_4870_2590843191_0_0",
           "friends": 1
         }
       ],
@@ -6356,15 +6460,11 @@
       "allClasses": [],
       "allPolicy": "",
       "board": "cars2_autoevent_12561_2558461772_0_0",
-      "boardsScanned": 17,
-      "scanMode": "ultra",
+      "boardsScanned": 104,
+      "scanMode": "catalog",
       "activeBoards": [
         {
-          "board": "cars2_autoevent_9261_2558461772_0_0",
-          "friends": 1
-        },
-        {
-          "board": "cars2_autoevent_9259_2558461772_0_0",
+          "board": "cars2_autoevent_9251_2558461772_0_0",
           "friends": 1
         },
         {
@@ -6372,7 +6472,11 @@
           "friends": 1
         },
         {
-          "board": "cars2_autoevent_9251_2558461772_0_0",
+          "board": "cars2_autoevent_9259_2558461772_0_0",
+          "friends": 1
+        },
+        {
+          "board": "cars2_autoevent_9261_2558461772_0_0",
           "friends": 1
         },
         {
@@ -6385,6 +6489,10 @@
         },
         {
           "board": "cars2_autoevent_9275_2558461772_0_0",
+          "friends": 1
+        },
+        {
+          "board": "cars2_autoevent_9278_2558461772_0_0",
           "friends": 1
         },
         {
@@ -6416,24 +6524,25 @@
           "friends": 1
         },
         {
-          "board": "cars2_autoevent_19158_2558461772_0_0",
-          "friends": 1
-        },
-        {
           "board": "cars2_autoevent_17064_2558461772_0_0",
           "friends": 1
         },
         {
-          "board": "cars2_autoevent_9278_2558461772_0_0",
+          "board": "cars2_autoevent_19158_2558461772_0_0",
           "friends": 1
         }
       ],
-      "boardErrors": [],
-      "scanStatus": "ok",
-      "catalogBoards": 104,
+      "boardErrors": [
+        {
+          "board": "cars2_autoevent_9302_2558461772_0_0",
+          "status": "find-wait-failed"
+        }
+      ],
+      "scanStatus": "partial",
+      "catalogBoards": 101,
       "friendsBoardsChecked": 101,
-      "catalogBoardsPending": 3,
-      "catalogCoverageComplete": false,
+      "catalogBoardsPending": 0,
+      "catalogCoverageComplete": true,
       "completeSteamCatalogVerified": false,
       "results": [
         {
@@ -7249,8 +7358,8 @@
       "allClasses": [],
       "allPolicy": "",
       "board": "cars2_autoevent_12507_399001429_0_0",
-      "boardsScanned": 4,
-      "scanMode": "ultra",
+      "boardsScanned": 101,
+      "scanMode": "catalog",
       "activeBoards": [
         {
           "board": "cars2_autoevent_7212_399001429_0_0",
@@ -7390,8 +7499,8 @@
       "allClasses": [],
       "allPolicy": "",
       "board": "cars2_autoevent_12569_4081662137_0_0",
-      "boardsScanned": 4,
-      "scanMode": "ultra",
+      "boardsScanned": 101,
+      "scanMode": "catalog",
       "activeBoards": [
         {
           "board": "cars2_autoevent_9556_4081662137_0_0",
@@ -7531,8 +7640,8 @@
       "allClasses": [],
       "allPolicy": "",
       "board": "cars2_autoevent_12535_3768760351_0_0",
-      "boardsScanned": 1,
-      "scanMode": "ultra",
+      "boardsScanned": 101,
+      "scanMode": "catalog",
       "activeBoards": [
         {
           "board": "cars2_autoevent_12535_3768760351_0_0",
@@ -7643,8 +7752,8 @@
       "allClasses": [],
       "allPolicy": "",
       "board": "cars2_autoevent_12345_1003427592_0_0",
-      "boardsScanned": 6,
-      "scanMode": "ultra",
+      "boardsScanned": 101,
+      "scanMode": "catalog",
       "activeBoards": [
         {
           "board": "cars2_autoevent_4293_1003427592_0_0",
@@ -7659,11 +7768,11 @@
           "friends": 1
         },
         {
-          "board": "cars2_autoevent_12344_1003427592_0_0",
+          "board": "cars2_autoevent_4329_1003427592_0_0",
           "friends": 1
         },
         {
-          "board": "cars2_autoevent_4329_1003427592_0_0",
+          "board": "cars2_autoevent_12344_1003427592_0_0",
           "friends": 1
         }
       ],
@@ -7893,8 +8002,8 @@
       "allClasses": [],
       "allPolicy": "",
       "board": "cars2_autoevent_12393_2910669413_0_0",
-      "boardsScanned": 2,
-      "scanMode": "ultra",
+      "boardsScanned": 101,
+      "scanMode": "catalog",
       "activeBoards": [
         {
           "board": "cars2_autoevent_12393_2910669413_0_0",
@@ -8050,8 +8159,8 @@
       "allClasses": [],
       "allPolicy": "",
       "board": "cars2_autoevent_12329_473366003_0_0",
-      "boardsScanned": 1,
-      "scanMode": "ultra",
+      "boardsScanned": 101,
+      "scanMode": "catalog",
       "activeBoards": [
         {
           "board": "cars2_autoevent_12329_473366003_0_0",
@@ -8162,13 +8271,9 @@
       "allClasses": [],
       "allPolicy": "",
       "board": "cars2_autoevent_12585_1063112912_0_0",
-      "boardsScanned": 4,
-      "scanMode": "ultra",
+      "boardsScanned": 103,
+      "scanMode": "catalog",
       "activeBoards": [
-        {
-          "board": "cars2_autoevent_12585_1063112912_0_0",
-          "friends": 1
-        },
         {
           "board": "cars2_autoevent_10201_1063112912_0_0",
           "friends": 1
@@ -8178,16 +8283,20 @@
           "friends": 1
         },
         {
+          "board": "cars2_autoevent_12585_1063112912_0_0",
+          "friends": 1
+        },
+        {
           "board": "cars2_autoevent_16271_1063112912_0_0",
           "friends": 1
         }
       ],
       "boardErrors": [],
       "scanStatus": "ok",
-      "catalogBoards": 103,
+      "catalogBoards": 101,
       "friendsBoardsChecked": 101,
-      "catalogBoardsPending": 2,
-      "catalogCoverageComplete": false,
+      "catalogBoardsPending": 0,
+      "catalogCoverageComplete": true,
       "completeSteamCatalogVerified": false,
       "results": [
         {
@@ -8409,41 +8518,9 @@
       "allClasses": [],
       "allPolicy": "",
       "board": "cars2_autoevent_12157_2111076703_0_0",
-      "boardsScanned": 15,
-      "scanMode": "ultra",
+      "boardsScanned": 101,
+      "scanMode": "catalog",
       "activeBoards": [
-        {
-          "board": "cars2_autoevent_367_2111076703_0_0",
-          "friends": 1
-        },
-        {
-          "board": "cars2_autoevent_376_2111076703_0_0",
-          "friends": 1
-        },
-        {
-          "board": "cars2_autoevent_385_2111076703_0_0",
-          "friends": 1
-        },
-        {
-          "board": "cars2_autoevent_352_2111076703_0_0",
-          "friends": 1
-        },
-        {
-          "board": "cars2_autoevent_12156_2111076703_0_0",
-          "friends": 1
-        },
-        {
-          "board": "cars2_autoevent_350_2111076703_0_0",
-          "friends": 1
-        },
-        {
-          "board": "cars2_autoevent_366_2111076703_0_0",
-          "friends": 1
-        },
-        {
-          "board": "cars2_autoevent_359_2111076703_0_0",
-          "friends": 1
-        },
         {
           "board": "cars2_autoevent_326_2111076703_0_0",
           "friends": 1
@@ -8457,15 +8534,51 @@
           "friends": 1
         },
         {
+          "board": "cars2_autoevent_350_2111076703_0_0",
+          "friends": 1
+        },
+        {
+          "board": "cars2_autoevent_352_2111076703_0_0",
+          "friends": 1
+        },
+        {
+          "board": "cars2_autoevent_359_2111076703_0_0",
+          "friends": 1
+        },
+        {
+          "board": "cars2_autoevent_360_2111076703_0_0",
+          "friends": 1
+        },
+        {
           "board": "cars2_autoevent_364_2111076703_0_0",
           "friends": 1
         },
         {
-          "board": "cars2_autoevent_17629_2111076703_0_0",
+          "board": "cars2_autoevent_366_2111076703_0_0",
+          "friends": 1
+        },
+        {
+          "board": "cars2_autoevent_367_2111076703_0_0",
+          "friends": 1
+        },
+        {
+          "board": "cars2_autoevent_376_2111076703_0_0",
+          "friends": 1
+        },
+        {
+          "board": "cars2_autoevent_385_2111076703_0_0",
           "friends": 1
         },
         {
           "board": "cars2_autoevent_11458_2111076703_0_0",
+          "friends": 1
+        },
+        {
+          "board": "cars2_autoevent_12156_2111076703_0_0",
+          "friends": 1
+        },
+        {
+          "board": "cars2_autoevent_17629_2111076703_0_0",
           "friends": 1
         }
       ],
@@ -8768,6 +8881,28 @@
         {
           "steamId": "76561198012880510",
           "driver": "pancar LBC",
+          "vehicleHash": -751207847,
+          "vehicle": "Ginetta G40 Cup",
+          "vehicleClass": "G40Cup",
+          "vehicleContent": "BASE/FREE",
+          "vehicleDlc": false,
+          "vehicleDlcName": "",
+          "catalogMatched": true,
+          "vehicleHashResolvedAs": -751207847,
+          "vehicleId": 3543759449,
+          "vehicleClassName": "G40Cup",
+          "vehicleYear": null,
+          "rank": 205,
+          "score": 108937,
+          "time": "01:48.937",
+          "board": "cars2_autoevent_360_2111076703_0_0",
+          "boardA": 360,
+          "boardB": 2111076703,
+          "mergedRank": 14
+        },
+        {
+          "steamId": "76561198012880510",
+          "driver": "pancar LBC",
           "vehicleHash": 1609162502,
           "vehicle": "Formula Junior",
           "vehicleClass": "F-Junior",
@@ -8785,7 +8920,7 @@
           "board": "cars2_autoevent_385_2111076703_0_0",
           "boardA": 385,
           "boardB": 2111076703,
-          "mergedRank": 14
+          "mergedRank": 15
         },
         {
           "steamId": "76561198012880510",
@@ -8932,19 +9067,27 @@
       "allClasses": [],
       "allPolicy": "",
       "board": "cars2_autoevent_12189_1910889511_0_0",
-      "boardsScanned": 7,
-      "scanMode": "ultra",
+      "boardsScanned": 101,
+      "scanMode": "catalog",
       "activeBoards": [
+        {
+          "board": "cars2_autoevent_1536_1910889511_0_0",
+          "friends": 1
+        },
         {
           "board": "cars2_autoevent_1575_1910889511_0_0",
           "friends": 1
         },
         {
-          "board": "cars2_autoevent_12188_1910889511_0_0",
+          "board": "cars2_autoevent_1603_1910889511_0_0",
           "friends": 1
         },
         {
-          "board": "cars2_autoevent_1603_1910889511_0_0",
+          "board": "cars2_autoevent_11490_1910889511_0_0",
+          "friends": 1
+        },
+        {
+          "board": "cars2_autoevent_12188_1910889511_0_0",
           "friends": 1
         },
         {
@@ -8953,14 +9096,6 @@
         },
         {
           "board": "cars2_autoevent_13157_1910889511_0_0",
-          "friends": 1
-        },
-        {
-          "board": "cars2_autoevent_1536_1910889511_0_0",
-          "friends": 1
-        },
-        {
-          "board": "cars2_autoevent_11490_1910889511_0_0",
           "friends": 1
         }
       ],
@@ -9257,15 +9392,15 @@
       "allClasses": [],
       "allPolicy": "",
       "board": "cars2_autoevent_12293_3745321037_0_0",
-      "boardsScanned": 4,
-      "scanMode": "ultra",
+      "boardsScanned": 101,
+      "scanMode": "catalog",
       "activeBoards": [
         {
-          "board": "cars2_autoevent_13196_3745321037_0_0",
+          "board": "cars2_autoevent_2358_3745321037_0_0",
           "friends": 1
         },
         {
-          "board": "cars2_autoevent_2358_3745321037_0_0",
+          "board": "cars2_autoevent_13196_3745321037_0_0",
           "friends": 1
         },
         {
@@ -9379,8 +9514,8 @@
       "allClasses": [],
       "allPolicy": "",
       "board": "cars2_autoevent_12395_568559152_0_0",
-      "boardsScanned": 4,
-      "scanMode": "ultra",
+      "boardsScanned": 101,
+      "scanMode": "catalog",
       "activeBoards": [
         {
           "board": "cars2_autoevent_6069_568559152_0_0",
@@ -9540,7 +9675,7 @@
       "allPolicy": "",
       "board": "cars2_autoevent_1527_2508899182_0_0",
       "boardsScanned": 1,
-      "scanMode": "ultra",
+      "scanMode": "catalog",
       "activeBoards": [
         {
           "board": "cars2_autoevent_1527_2508899182_0_0",
@@ -9650,11 +9785,23 @@
       "allClasses": [],
       "allPolicy": "",
       "board": "cars2_autoevent_9986_2074495683_0_0",
-      "boardsScanned": 7,
-      "scanMode": "ultra",
+      "boardsScanned": 101,
+      "scanMode": "catalog",
       "activeBoards": [
         {
+          "board": "cars2_autoevent_9947_2074495683_0_0",
+          "friends": 1
+        },
+        {
+          "board": "cars2_autoevent_9956_2074495683_0_0",
+          "friends": 1
+        },
+        {
           "board": "cars2_autoevent_9961_2074495683_0_0",
+          "friends": 1
+        },
+        {
+          "board": "cars2_autoevent_9962_2074495683_0_0",
           "friends": 1
         },
         {
@@ -9666,20 +9813,8 @@
           "friends": 1
         },
         {
-          "board": "cars2_autoevent_9962_2074495683_0_0",
-          "friends": 1
-        },
-        {
           "board": "cars2_autoevent_12100_2074495683_0_0",
           "friends": 2
-        },
-        {
-          "board": "cars2_autoevent_9947_2074495683_0_0",
-          "friends": 1
-        },
-        {
-          "board": "cars2_autoevent_9956_2074495683_0_0",
-          "friends": 1
         }
       ],
       "boardErrors": [],
@@ -9979,8 +10114,8 @@
       "allClasses": [],
       "allPolicy": "",
       "board": "cars2_autoevent_17517_2286887510_0_0",
-      "boardsScanned": 4,
-      "scanMode": "ultra",
+      "boardsScanned": 100,
+      "scanMode": "catalog",
       "activeBoards": [
         {
           "board": "cars2_autoevent_17517_2286887510_0_0",
@@ -10207,8 +10342,8 @@
       "allClasses": [],
       "allPolicy": "",
       "board": "cars2_autoevent_3425_693994049_0_0",
-      "boardsScanned": 1,
-      "scanMode": "ultra",
+      "boardsScanned": 101,
+      "scanMode": "catalog",
       "activeBoards": [
         {
           "board": "cars2_autoevent_3425_693994049_0_0",
@@ -10319,8 +10454,8 @@
       "allClasses": [],
       "allPolicy": "",
       "board": "cars2_autoevent_277_2395345560_0_0",
-      "boardsScanned": 2,
-      "scanMode": "ultra",
+      "boardsScanned": 101,
+      "scanMode": "catalog",
       "activeBoards": [
         {
           "board": "cars2_autoevent_277_2395345560_0_0",
@@ -10477,7 +10612,7 @@
       "allPolicy": "",
       "board": "cars2_autoevent_4887_1869056157_0_0",
       "boardsScanned": 1,
-      "scanMode": "ultra",
+      "scanMode": "catalog",
       "activeBoards": [
         {
           "board": "cars2_autoevent_4887_1869056157_0_0",
@@ -10585,8 +10720,8 @@
       "allClasses": [],
       "allPolicy": "",
       "board": "",
-      "boardsScanned": 5,
-      "scanMode": "ultra",
+      "boardsScanned": 101,
+      "scanMode": "catalog",
       "activeBoards": [
         {
           "board": "cars2_autoevent_545_1080325116_0_0",
@@ -10835,8 +10970,8 @@
       "allClasses": [],
       "allPolicy": "",
       "board": "cars2_autoevent_18472_2995420810_0_0",
-      "boardsScanned": 3,
-      "scanMode": "ultra",
+      "boardsScanned": 99,
+      "scanMode": "catalog",
       "activeBoards": [
         {
           "board": "cars2_autoevent_18442_2995420810_0_0",
@@ -11005,8 +11140,8 @@
       "allClasses": [],
       "allPolicy": "",
       "board": "cars2_autoevent_6479_3598113364_0_0",
-      "boardsScanned": 1,
-      "scanMode": "ultra",
+      "boardsScanned": 101,
+      "scanMode": "catalog",
       "activeBoards": [
         {
           "board": "cars2_autoevent_6479_3598113364_0_0",
@@ -11079,13 +11214,9 @@
       "allClasses": [],
       "allPolicy": "",
       "board": "cars2_autoevent_18039_3674087052_0_0",
-      "boardsScanned": 4,
-      "scanMode": "ultra",
+      "boardsScanned": 101,
+      "scanMode": "catalog",
       "activeBoards": [
-        {
-          "board": "cars2_autoevent_18039_3674087052_0_0",
-          "friends": 1
-        },
         {
           "board": "cars2_autoevent_665_3674087052_0_0",
           "friends": 1
@@ -11096,6 +11227,10 @@
         },
         {
           "board": "cars2_autoevent_12661_3674087052_0_0",
+          "friends": 1
+        },
+        {
+          "board": "cars2_autoevent_18039_3674087052_0_0",
           "friends": 1
         }
       ],
@@ -22175,6 +22310,231 @@
       "displayDelta": "-3.862",
       "displayFriendColor": "gold",
       "displayTimeColor": "green"
+    },
+    {
+      "timestamp": "2026-12-17T17:09:32+01:00",
+      "challengeId": 11,
+      "driver": "pancar LBC",
+      "steamId": "76561198012880510",
+      "vehicleHash": 1025465700,
+      "vehicle": "Maserati GT2 Stradale",
+      "vehicleClass": "Supercars",
+      "vehicleDlc": true,
+      "vehicleDlcName": "Supercars Pt.2",
+      "board": "cars2_autoevent_4728_2816254725_0_0",
+      "boardA": 4728,
+      "boardB": 2816254725,
+      "track": "Interlagos GP",
+      "score": 103063,
+      "time": "01:43.063",
+      "isNew": true,
+      "deltaMs": null,
+      "delta": "NEW",
+      "challengeEligible": false,
+      "scopes": [
+        "king"
+      ],
+      "oldWorldRank": null,
+      "newWorldRank": 97,
+      "worldJump": "97",
+      "worldColor": "",
+      "timeColor": "blue",
+      "kingFriendJump": "11",
+      "kingFriendColor": "",
+      "challengeFriendJump": "—",
+      "challengeFriendColor": "",
+      "friendJump": "11",
+      "friendColor": "",
+      "oldFriendRank": null,
+      "newFriendRank": 11,
+      "frozen": true,
+      "historySource": "snapshot-delta",
+      "impactEvent": true,
+      "eventType": "NEW",
+      "displaySemanticColor": "purple",
+      "displayDelta": "NEW",
+      "displayFriendColor": "",
+      "displayTimeColor": "blue"
+    },
+    {
+      "timestamp": "2026-12-17T17:09:32+01:00",
+      "challengeId": 11,
+      "driver": "pancar LBC",
+      "steamId": "76561198012880510",
+      "vehicleHash": 1368036017,
+      "vehicle": "BMW M1 Procar",
+      "vehicleClass": "Procar",
+      "vehicleDlc": false,
+      "vehicleDlcName": "",
+      "board": "cars2_autoevent_4702_2816254725_0_0",
+      "boardA": 4702,
+      "boardB": 2816254725,
+      "track": "Interlagos GP",
+      "score": 106007,
+      "time": "01:46.007",
+      "isNew": true,
+      "deltaMs": null,
+      "delta": "NEW",
+      "challengeEligible": false,
+      "scopes": [
+        "king"
+      ],
+      "oldWorldRank": null,
+      "newWorldRank": 269,
+      "worldJump": "269",
+      "worldColor": "",
+      "timeColor": "blue",
+      "kingFriendJump": "14",
+      "kingFriendColor": "",
+      "challengeFriendJump": "—",
+      "challengeFriendColor": "",
+      "friendJump": "14",
+      "friendColor": "",
+      "oldFriendRank": null,
+      "newFriendRank": 14,
+      "frozen": true,
+      "historySource": "snapshot-delta",
+      "impactEvent": true,
+      "eventType": "NEW",
+      "displaySemanticColor": "purple",
+      "displayDelta": "NEW",
+      "displayFriendColor": "",
+      "displayTimeColor": "blue"
+    },
+    {
+      "timestamp": "2026-12-17T17:09:32+01:00",
+      "challengeId": 11,
+      "driver": "pancar LBC",
+      "steamId": "76561198012880510",
+      "vehicleHash": 1818602836,
+      "vehicle": "MINI Cooper JCW",
+      "vehicleClass": "MiniChallenge",
+      "vehicleDlc": false,
+      "vehicleDlcName": "",
+      "board": "cars2_autoevent_4700_2816254725_0_0",
+      "boardA": 4700,
+      "boardB": 2816254725,
+      "track": "Interlagos GP",
+      "score": 107703,
+      "time": "01:47.703",
+      "isNew": true,
+      "deltaMs": null,
+      "delta": "NEW",
+      "challengeEligible": false,
+      "scopes": [
+        "king"
+      ],
+      "oldWorldRank": null,
+      "newWorldRank": 681,
+      "worldJump": "681",
+      "worldColor": "",
+      "timeColor": "blue",
+      "kingFriendJump": "16",
+      "kingFriendColor": "",
+      "challengeFriendJump": "—",
+      "challengeFriendColor": "",
+      "friendJump": "16",
+      "friendColor": "",
+      "oldFriendRank": null,
+      "newFriendRank": 16,
+      "frozen": true,
+      "historySource": "snapshot-delta",
+      "impactEvent": true,
+      "eventType": "NEW",
+      "displaySemanticColor": "purple",
+      "displayDelta": "NEW",
+      "displayFriendColor": "",
+      "displayTimeColor": "blue"
+    },
+    {
+      "timestamp": "2026-12-17T17:09:32+01:00",
+      "challengeId": 14,
+      "driver": "pancar LBC",
+      "steamId": "76561198012880510",
+      "vehicleHash": -615502661,
+      "vehicle": "Aston Martin Valkyrie",
+      "vehicleClass": "Hypercars",
+      "vehicleDlc": true,
+      "vehicleDlcName": "Supercars Pt.2",
+      "board": "cars2_autoevent_528_2355862379_0_0",
+      "boardA": 528,
+      "boardB": 2355862379,
+      "track": "Azure Circuit 2021",
+      "score": 114239,
+      "time": "01:54.239",
+      "isNew": true,
+      "deltaMs": null,
+      "delta": "NEW",
+      "challengeEligible": false,
+      "scopes": [
+        "king"
+      ],
+      "oldWorldRank": null,
+      "newWorldRank": 50,
+      "worldJump": "50",
+      "worldColor": "",
+      "timeColor": "blue",
+      "kingFriendJump": "14",
+      "kingFriendColor": "",
+      "challengeFriendJump": "—",
+      "challengeFriendColor": "",
+      "friendJump": "14",
+      "friendColor": "",
+      "oldFriendRank": null,
+      "newFriendRank": 14,
+      "frozen": true,
+      "historySource": "snapshot-delta",
+      "impactEvent": true,
+      "eventType": "NEW",
+      "displaySemanticColor": "purple",
+      "displayDelta": "NEW",
+      "displayFriendColor": "",
+      "displayTimeColor": "blue"
+    },
+    {
+      "timestamp": "2026-12-17T17:09:32+01:00",
+      "challengeId": 24,
+      "driver": "pancar LBC",
+      "steamId": "76561198012880510",
+      "vehicleHash": -751207847,
+      "vehicle": "Ginetta G40 Cup",
+      "vehicleClass": "G40Cup",
+      "vehicleDlc": false,
+      "vehicleDlcName": "",
+      "board": "cars2_autoevent_360_2111076703_0_0",
+      "boardA": 360,
+      "boardB": 2111076703,
+      "track": "Autódromo Yahuarcocha",
+      "score": 108937,
+      "time": "01:48.937",
+      "isNew": true,
+      "deltaMs": null,
+      "delta": "NEW",
+      "challengeEligible": false,
+      "scopes": [
+        "king"
+      ],
+      "oldWorldRank": null,
+      "newWorldRank": 205,
+      "worldJump": "205",
+      "worldColor": "",
+      "timeColor": "blue",
+      "kingFriendJump": "14",
+      "kingFriendColor": "",
+      "challengeFriendJump": "—",
+      "challengeFriendColor": "",
+      "friendJump": "14",
+      "friendColor": "",
+      "oldFriendRank": null,
+      "newFriendRank": 14,
+      "frozen": true,
+      "historySource": "snapshot-delta",
+      "impactEvent": true,
+      "eventType": "NEW",
+      "displaySemanticColor": "purple",
+      "displayDelta": "NEW",
+      "displayFriendColor": "",
+      "displayTimeColor": "blue"
     }
   ],
   "historyKing": [
@@ -32691,6 +33051,231 @@
       "displayDelta": "-3.862",
       "displayFriendColor": "gold",
       "displayTimeColor": "green"
+    },
+    {
+      "timestamp": "2026-12-17T17:09:32+01:00",
+      "challengeId": 11,
+      "driver": "pancar LBC",
+      "steamId": "76561198012880510",
+      "vehicleHash": 1025465700,
+      "vehicle": "Maserati GT2 Stradale",
+      "vehicleClass": "Supercars",
+      "vehicleDlc": true,
+      "vehicleDlcName": "Supercars Pt.2",
+      "board": "cars2_autoevent_4728_2816254725_0_0",
+      "boardA": 4728,
+      "boardB": 2816254725,
+      "track": "Interlagos GP",
+      "score": 103063,
+      "time": "01:43.063",
+      "isNew": true,
+      "deltaMs": null,
+      "delta": "NEW",
+      "challengeEligible": false,
+      "scopes": [
+        "king"
+      ],
+      "oldWorldRank": null,
+      "newWorldRank": 97,
+      "worldJump": "97",
+      "worldColor": "",
+      "timeColor": "blue",
+      "kingFriendJump": "11",
+      "kingFriendColor": "",
+      "challengeFriendJump": "—",
+      "challengeFriendColor": "",
+      "friendJump": "11",
+      "friendColor": "",
+      "oldFriendRank": null,
+      "newFriendRank": 11,
+      "frozen": true,
+      "historySource": "snapshot-delta",
+      "impactEvent": true,
+      "eventType": "NEW",
+      "displaySemanticColor": "purple",
+      "displayDelta": "NEW",
+      "displayFriendColor": "purple",
+      "displayTimeColor": "blue"
+    },
+    {
+      "timestamp": "2026-12-17T17:09:32+01:00",
+      "challengeId": 11,
+      "driver": "pancar LBC",
+      "steamId": "76561198012880510",
+      "vehicleHash": 1368036017,
+      "vehicle": "BMW M1 Procar",
+      "vehicleClass": "Procar",
+      "vehicleDlc": false,
+      "vehicleDlcName": "",
+      "board": "cars2_autoevent_4702_2816254725_0_0",
+      "boardA": 4702,
+      "boardB": 2816254725,
+      "track": "Interlagos GP",
+      "score": 106007,
+      "time": "01:46.007",
+      "isNew": true,
+      "deltaMs": null,
+      "delta": "NEW",
+      "challengeEligible": false,
+      "scopes": [
+        "king"
+      ],
+      "oldWorldRank": null,
+      "newWorldRank": 269,
+      "worldJump": "269",
+      "worldColor": "",
+      "timeColor": "blue",
+      "kingFriendJump": "14",
+      "kingFriendColor": "",
+      "challengeFriendJump": "—",
+      "challengeFriendColor": "",
+      "friendJump": "14",
+      "friendColor": "",
+      "oldFriendRank": null,
+      "newFriendRank": 14,
+      "frozen": true,
+      "historySource": "snapshot-delta",
+      "impactEvent": true,
+      "eventType": "NEW",
+      "displaySemanticColor": "purple",
+      "displayDelta": "NEW",
+      "displayFriendColor": "purple",
+      "displayTimeColor": "blue"
+    },
+    {
+      "timestamp": "2026-12-17T17:09:32+01:00",
+      "challengeId": 11,
+      "driver": "pancar LBC",
+      "steamId": "76561198012880510",
+      "vehicleHash": 1818602836,
+      "vehicle": "MINI Cooper JCW",
+      "vehicleClass": "MiniChallenge",
+      "vehicleDlc": false,
+      "vehicleDlcName": "",
+      "board": "cars2_autoevent_4700_2816254725_0_0",
+      "boardA": 4700,
+      "boardB": 2816254725,
+      "track": "Interlagos GP",
+      "score": 107703,
+      "time": "01:47.703",
+      "isNew": true,
+      "deltaMs": null,
+      "delta": "NEW",
+      "challengeEligible": false,
+      "scopes": [
+        "king"
+      ],
+      "oldWorldRank": null,
+      "newWorldRank": 681,
+      "worldJump": "681",
+      "worldColor": "",
+      "timeColor": "blue",
+      "kingFriendJump": "16",
+      "kingFriendColor": "",
+      "challengeFriendJump": "—",
+      "challengeFriendColor": "",
+      "friendJump": "16",
+      "friendColor": "",
+      "oldFriendRank": null,
+      "newFriendRank": 16,
+      "frozen": true,
+      "historySource": "snapshot-delta",
+      "impactEvent": true,
+      "eventType": "NEW",
+      "displaySemanticColor": "purple",
+      "displayDelta": "NEW",
+      "displayFriendColor": "purple",
+      "displayTimeColor": "blue"
+    },
+    {
+      "timestamp": "2026-12-17T17:09:32+01:00",
+      "challengeId": 14,
+      "driver": "pancar LBC",
+      "steamId": "76561198012880510",
+      "vehicleHash": -615502661,
+      "vehicle": "Aston Martin Valkyrie",
+      "vehicleClass": "Hypercars",
+      "vehicleDlc": true,
+      "vehicleDlcName": "Supercars Pt.2",
+      "board": "cars2_autoevent_528_2355862379_0_0",
+      "boardA": 528,
+      "boardB": 2355862379,
+      "track": "Azure Circuit 2021",
+      "score": 114239,
+      "time": "01:54.239",
+      "isNew": true,
+      "deltaMs": null,
+      "delta": "NEW",
+      "challengeEligible": false,
+      "scopes": [
+        "king"
+      ],
+      "oldWorldRank": null,
+      "newWorldRank": 50,
+      "worldJump": "50",
+      "worldColor": "",
+      "timeColor": "blue",
+      "kingFriendJump": "14",
+      "kingFriendColor": "",
+      "challengeFriendJump": "—",
+      "challengeFriendColor": "",
+      "friendJump": "14",
+      "friendColor": "",
+      "oldFriendRank": null,
+      "newFriendRank": 14,
+      "frozen": true,
+      "historySource": "snapshot-delta",
+      "impactEvent": true,
+      "eventType": "NEW",
+      "displaySemanticColor": "purple",
+      "displayDelta": "NEW",
+      "displayFriendColor": "purple",
+      "displayTimeColor": "blue"
+    },
+    {
+      "timestamp": "2026-12-17T17:09:32+01:00",
+      "challengeId": 24,
+      "driver": "pancar LBC",
+      "steamId": "76561198012880510",
+      "vehicleHash": -751207847,
+      "vehicle": "Ginetta G40 Cup",
+      "vehicleClass": "G40Cup",
+      "vehicleDlc": false,
+      "vehicleDlcName": "",
+      "board": "cars2_autoevent_360_2111076703_0_0",
+      "boardA": 360,
+      "boardB": 2111076703,
+      "track": "Autódromo Yahuarcocha",
+      "score": 108937,
+      "time": "01:48.937",
+      "isNew": true,
+      "deltaMs": null,
+      "delta": "NEW",
+      "challengeEligible": false,
+      "scopes": [
+        "king"
+      ],
+      "oldWorldRank": null,
+      "newWorldRank": 205,
+      "worldJump": "205",
+      "worldColor": "",
+      "timeColor": "blue",
+      "kingFriendJump": "14",
+      "kingFriendColor": "",
+      "challengeFriendJump": "—",
+      "challengeFriendColor": "",
+      "friendJump": "14",
+      "friendColor": "",
+      "oldFriendRank": null,
+      "newFriendRank": 14,
+      "frozen": true,
+      "historySource": "snapshot-delta",
+      "impactEvent": true,
+      "eventType": "NEW",
+      "displaySemanticColor": "purple",
+      "displayDelta": "NEW",
+      "displayFriendColor": "purple",
+      "displayTimeColor": "blue"
     }
   ],
   "kingMasterTop20": [
@@ -43011,9 +43596,469 @@
       "displayTimeColor": "green",
       "kingFrozen": true,
       "kingFrozenAt": "2026-12-17T17:06:48+01:00"
+    },
+    {
+      "timestamp": "2026-12-17T17:09:32+01:00",
+      "challengeId": 11,
+      "driver": "pancar LBC",
+      "steamId": "76561198012880510",
+      "vehicleHash": 1025465700,
+      "vehicle": "Maserati GT2 Stradale",
+      "vehicleClass": "Supercars",
+      "vehicleDlc": true,
+      "vehicleDlcName": "Supercars Pt.2",
+      "board": "cars2_autoevent_4728_2816254725_0_0",
+      "boardA": 4728,
+      "boardB": 2816254725,
+      "track": "Interlagos GP",
+      "score": 103063,
+      "time": "01:43.063",
+      "isNew": true,
+      "deltaMs": null,
+      "delta": "NEW",
+      "challengeEligible": false,
+      "scopes": [
+        "king"
+      ],
+      "oldWorldRank": null,
+      "newWorldRank": 97,
+      "worldJump": "97",
+      "worldColor": "",
+      "timeColor": "purple",
+      "kingFriendJump": "11",
+      "kingFriendColor": "",
+      "challengeFriendJump": "—",
+      "challengeFriendColor": "",
+      "friendJump": "11",
+      "friendColor": "",
+      "oldFriendRank": null,
+      "newFriendRank": 11,
+      "frozen": true,
+      "historySource": "snapshot-delta",
+      "impactEvent": true,
+      "eventType": "NEW",
+      "displaySemanticColor": "purple",
+      "displayDelta": "NEW",
+      "displayFriendColor": "purple",
+      "displayTimeColor": "blue",
+      "kingFrozen": true,
+      "kingFrozenAt": "2026-12-17T17:09:32+01:00"
+    },
+    {
+      "timestamp": "2026-12-17T17:09:32+01:00",
+      "challengeId": 11,
+      "driver": "pancar LBC",
+      "steamId": "76561198012880510",
+      "vehicleHash": 1368036017,
+      "vehicle": "BMW M1 Procar",
+      "vehicleClass": "Procar",
+      "vehicleDlc": false,
+      "vehicleDlcName": "",
+      "board": "cars2_autoevent_4702_2816254725_0_0",
+      "boardA": 4702,
+      "boardB": 2816254725,
+      "track": "Interlagos GP",
+      "score": 106007,
+      "time": "01:46.007",
+      "isNew": true,
+      "deltaMs": null,
+      "delta": "NEW",
+      "challengeEligible": false,
+      "scopes": [
+        "king"
+      ],
+      "oldWorldRank": null,
+      "newWorldRank": 269,
+      "worldJump": "269",
+      "worldColor": "",
+      "timeColor": "purple",
+      "kingFriendJump": "14",
+      "kingFriendColor": "",
+      "challengeFriendJump": "—",
+      "challengeFriendColor": "",
+      "friendJump": "14",
+      "friendColor": "",
+      "oldFriendRank": null,
+      "newFriendRank": 14,
+      "frozen": true,
+      "historySource": "snapshot-delta",
+      "impactEvent": true,
+      "eventType": "NEW",
+      "displaySemanticColor": "purple",
+      "displayDelta": "NEW",
+      "displayFriendColor": "purple",
+      "displayTimeColor": "blue",
+      "kingFrozen": true,
+      "kingFrozenAt": "2026-12-17T17:09:32+01:00"
+    },
+    {
+      "timestamp": "2026-12-17T17:09:32+01:00",
+      "challengeId": 11,
+      "driver": "pancar LBC",
+      "steamId": "76561198012880510",
+      "vehicleHash": 1818602836,
+      "vehicle": "MINI Cooper JCW",
+      "vehicleClass": "MiniChallenge",
+      "vehicleDlc": false,
+      "vehicleDlcName": "",
+      "board": "cars2_autoevent_4700_2816254725_0_0",
+      "boardA": 4700,
+      "boardB": 2816254725,
+      "track": "Interlagos GP",
+      "score": 107703,
+      "time": "01:47.703",
+      "isNew": true,
+      "deltaMs": null,
+      "delta": "NEW",
+      "challengeEligible": false,
+      "scopes": [
+        "king"
+      ],
+      "oldWorldRank": null,
+      "newWorldRank": 681,
+      "worldJump": "681",
+      "worldColor": "",
+      "timeColor": "purple",
+      "kingFriendJump": "16",
+      "kingFriendColor": "",
+      "challengeFriendJump": "—",
+      "challengeFriendColor": "",
+      "friendJump": "16",
+      "friendColor": "",
+      "oldFriendRank": null,
+      "newFriendRank": 16,
+      "frozen": true,
+      "historySource": "snapshot-delta",
+      "impactEvent": true,
+      "eventType": "NEW",
+      "displaySemanticColor": "purple",
+      "displayDelta": "NEW",
+      "displayFriendColor": "purple",
+      "displayTimeColor": "blue",
+      "kingFrozen": true,
+      "kingFrozenAt": "2026-12-17T17:09:32+01:00"
+    },
+    {
+      "timestamp": "2026-12-17T17:09:32+01:00",
+      "challengeId": 14,
+      "driver": "pancar LBC",
+      "steamId": "76561198012880510",
+      "vehicleHash": -615502661,
+      "vehicle": "Aston Martin Valkyrie",
+      "vehicleClass": "Hypercars",
+      "vehicleDlc": true,
+      "vehicleDlcName": "Supercars Pt.2",
+      "board": "cars2_autoevent_528_2355862379_0_0",
+      "boardA": 528,
+      "boardB": 2355862379,
+      "track": "Azure Circuit 2021",
+      "score": 114239,
+      "time": "01:54.239",
+      "isNew": true,
+      "deltaMs": null,
+      "delta": "NEW",
+      "challengeEligible": false,
+      "scopes": [
+        "king"
+      ],
+      "oldWorldRank": null,
+      "newWorldRank": 50,
+      "worldJump": "50",
+      "worldColor": "",
+      "timeColor": "purple",
+      "kingFriendJump": "14",
+      "kingFriendColor": "",
+      "challengeFriendJump": "—",
+      "challengeFriendColor": "",
+      "friendJump": "14",
+      "friendColor": "",
+      "oldFriendRank": null,
+      "newFriendRank": 14,
+      "frozen": true,
+      "historySource": "snapshot-delta",
+      "impactEvent": true,
+      "eventType": "NEW",
+      "displaySemanticColor": "purple",
+      "displayDelta": "NEW",
+      "displayFriendColor": "purple",
+      "displayTimeColor": "blue",
+      "kingFrozen": true,
+      "kingFrozenAt": "2026-12-17T17:09:32+01:00"
+    },
+    {
+      "timestamp": "2026-12-17T17:09:32+01:00",
+      "challengeId": 24,
+      "driver": "pancar LBC",
+      "steamId": "76561198012880510",
+      "vehicleHash": -751207847,
+      "vehicle": "Ginetta G40 Cup",
+      "vehicleClass": "G40Cup",
+      "vehicleDlc": false,
+      "vehicleDlcName": "",
+      "board": "cars2_autoevent_360_2111076703_0_0",
+      "boardA": 360,
+      "boardB": 2111076703,
+      "track": "Autódromo Yahuarcocha",
+      "score": 108937,
+      "time": "01:48.937",
+      "isNew": true,
+      "deltaMs": null,
+      "delta": "NEW",
+      "challengeEligible": false,
+      "scopes": [
+        "king"
+      ],
+      "oldWorldRank": null,
+      "newWorldRank": 205,
+      "worldJump": "205",
+      "worldColor": "",
+      "timeColor": "purple",
+      "kingFriendJump": "14",
+      "kingFriendColor": "",
+      "challengeFriendJump": "—",
+      "challengeFriendColor": "",
+      "friendJump": "14",
+      "friendColor": "",
+      "oldFriendRank": null,
+      "newFriendRank": 14,
+      "frozen": true,
+      "historySource": "snapshot-delta",
+      "impactEvent": true,
+      "eventType": "NEW",
+      "displaySemanticColor": "purple",
+      "displayDelta": "NEW",
+      "displayFriendColor": "purple",
+      "displayTimeColor": "blue",
+      "kingFrozen": true,
+      "kingFrozenAt": "2026-12-17T17:09:32+01:00"
     }
   ],
   "kingDisplayHistory": [
+    {
+      "timestamp": "2026-12-17T17:09:32+01:00",
+      "challengeId": 11,
+      "driver": "pancar LBC",
+      "steamId": "76561198012880510",
+      "vehicleHash": 1025465700,
+      "vehicle": "Maserati GT2 Stradale",
+      "vehicleClass": "Supercars",
+      "vehicleDlc": true,
+      "vehicleDlcName": "Supercars Pt.2",
+      "board": "cars2_autoevent_4728_2816254725_0_0",
+      "boardA": 4728,
+      "boardB": 2816254725,
+      "track": "Interlagos GP",
+      "score": 103063,
+      "time": "01:43.063",
+      "isNew": true,
+      "deltaMs": null,
+      "delta": "NEW",
+      "challengeEligible": false,
+      "scopes": [
+        "king"
+      ],
+      "oldWorldRank": null,
+      "newWorldRank": 97,
+      "worldJump": "97",
+      "worldColor": "",
+      "timeColor": "blue",
+      "kingFriendJump": "11",
+      "kingFriendColor": "",
+      "challengeFriendJump": "—",
+      "challengeFriendColor": "",
+      "friendJump": "11",
+      "friendColor": "",
+      "oldFriendRank": null,
+      "newFriendRank": 11,
+      "frozen": true,
+      "historySource": "snapshot-delta",
+      "impactEvent": true,
+      "eventType": "NEW",
+      "displaySemanticColor": "purple",
+      "displayDelta": "NEW",
+      "displayFriendColor": "purple",
+      "displayTimeColor": "blue"
+    },
+    {
+      "timestamp": "2026-12-17T17:09:32+01:00",
+      "challengeId": 11,
+      "driver": "pancar LBC",
+      "steamId": "76561198012880510",
+      "vehicleHash": 1368036017,
+      "vehicle": "BMW M1 Procar",
+      "vehicleClass": "Procar",
+      "vehicleDlc": false,
+      "vehicleDlcName": "",
+      "board": "cars2_autoevent_4702_2816254725_0_0",
+      "boardA": 4702,
+      "boardB": 2816254725,
+      "track": "Interlagos GP",
+      "score": 106007,
+      "time": "01:46.007",
+      "isNew": true,
+      "deltaMs": null,
+      "delta": "NEW",
+      "challengeEligible": false,
+      "scopes": [
+        "king"
+      ],
+      "oldWorldRank": null,
+      "newWorldRank": 269,
+      "worldJump": "269",
+      "worldColor": "",
+      "timeColor": "blue",
+      "kingFriendJump": "14",
+      "kingFriendColor": "",
+      "challengeFriendJump": "—",
+      "challengeFriendColor": "",
+      "friendJump": "14",
+      "friendColor": "",
+      "oldFriendRank": null,
+      "newFriendRank": 14,
+      "frozen": true,
+      "historySource": "snapshot-delta",
+      "impactEvent": true,
+      "eventType": "NEW",
+      "displaySemanticColor": "purple",
+      "displayDelta": "NEW",
+      "displayFriendColor": "purple",
+      "displayTimeColor": "blue"
+    },
+    {
+      "timestamp": "2026-12-17T17:09:32+01:00",
+      "challengeId": 11,
+      "driver": "pancar LBC",
+      "steamId": "76561198012880510",
+      "vehicleHash": 1818602836,
+      "vehicle": "MINI Cooper JCW",
+      "vehicleClass": "MiniChallenge",
+      "vehicleDlc": false,
+      "vehicleDlcName": "",
+      "board": "cars2_autoevent_4700_2816254725_0_0",
+      "boardA": 4700,
+      "boardB": 2816254725,
+      "track": "Interlagos GP",
+      "score": 107703,
+      "time": "01:47.703",
+      "isNew": true,
+      "deltaMs": null,
+      "delta": "NEW",
+      "challengeEligible": false,
+      "scopes": [
+        "king"
+      ],
+      "oldWorldRank": null,
+      "newWorldRank": 681,
+      "worldJump": "681",
+      "worldColor": "",
+      "timeColor": "blue",
+      "kingFriendJump": "16",
+      "kingFriendColor": "",
+      "challengeFriendJump": "—",
+      "challengeFriendColor": "",
+      "friendJump": "16",
+      "friendColor": "",
+      "oldFriendRank": null,
+      "newFriendRank": 16,
+      "frozen": true,
+      "historySource": "snapshot-delta",
+      "impactEvent": true,
+      "eventType": "NEW",
+      "displaySemanticColor": "purple",
+      "displayDelta": "NEW",
+      "displayFriendColor": "purple",
+      "displayTimeColor": "blue"
+    },
+    {
+      "timestamp": "2026-12-17T17:09:32+01:00",
+      "challengeId": 14,
+      "driver": "pancar LBC",
+      "steamId": "76561198012880510",
+      "vehicleHash": -615502661,
+      "vehicle": "Aston Martin Valkyrie",
+      "vehicleClass": "Hypercars",
+      "vehicleDlc": true,
+      "vehicleDlcName": "Supercars Pt.2",
+      "board": "cars2_autoevent_528_2355862379_0_0",
+      "boardA": 528,
+      "boardB": 2355862379,
+      "track": "Azure Circuit 2021",
+      "score": 114239,
+      "time": "01:54.239",
+      "isNew": true,
+      "deltaMs": null,
+      "delta": "NEW",
+      "challengeEligible": false,
+      "scopes": [
+        "king"
+      ],
+      "oldWorldRank": null,
+      "newWorldRank": 50,
+      "worldJump": "50",
+      "worldColor": "",
+      "timeColor": "blue",
+      "kingFriendJump": "14",
+      "kingFriendColor": "",
+      "challengeFriendJump": "—",
+      "challengeFriendColor": "",
+      "friendJump": "14",
+      "friendColor": "",
+      "oldFriendRank": null,
+      "newFriendRank": 14,
+      "frozen": true,
+      "historySource": "snapshot-delta",
+      "impactEvent": true,
+      "eventType": "NEW",
+      "displaySemanticColor": "purple",
+      "displayDelta": "NEW",
+      "displayFriendColor": "purple",
+      "displayTimeColor": "blue"
+    },
+    {
+      "timestamp": "2026-12-17T17:09:32+01:00",
+      "challengeId": 24,
+      "driver": "pancar LBC",
+      "steamId": "76561198012880510",
+      "vehicleHash": -751207847,
+      "vehicle": "Ginetta G40 Cup",
+      "vehicleClass": "G40Cup",
+      "vehicleDlc": false,
+      "vehicleDlcName": "",
+      "board": "cars2_autoevent_360_2111076703_0_0",
+      "boardA": 360,
+      "boardB": 2111076703,
+      "track": "Autódromo Yahuarcocha",
+      "score": 108937,
+      "time": "01:48.937",
+      "isNew": true,
+      "deltaMs": null,
+      "delta": "NEW",
+      "challengeEligible": false,
+      "scopes": [
+        "king"
+      ],
+      "oldWorldRank": null,
+      "newWorldRank": 205,
+      "worldJump": "205",
+      "worldColor": "",
+      "timeColor": "blue",
+      "kingFriendJump": "14",
+      "kingFriendColor": "",
+      "challengeFriendJump": "—",
+      "challengeFriendColor": "",
+      "friendJump": "14",
+      "friendColor": "",
+      "oldFriendRank": null,
+      "newFriendRank": 14,
+      "frozen": true,
+      "historySource": "snapshot-delta",
+      "impactEvent": true,
+      "eventType": "NEW",
+      "displaySemanticColor": "purple",
+      "displayDelta": "NEW",
+      "displayFriendColor": "purple",
+      "displayTimeColor": "blue"
+    },
     {
       "timestamp": "2026-12-17T17:06:48+01:00",
       "challengeId": 1,
@@ -55932,6 +56977,231 @@
   ],
   "last10": [
     {
+      "timestamp": "2026-12-17T17:09:32+01:00",
+      "challengeId": 11,
+      "driver": "pancar LBC",
+      "steamId": "76561198012880510",
+      "vehicleHash": 1025465700,
+      "vehicle": "Maserati GT2 Stradale",
+      "vehicleClass": "Supercars",
+      "vehicleDlc": true,
+      "vehicleDlcName": "Supercars Pt.2",
+      "board": "cars2_autoevent_4728_2816254725_0_0",
+      "boardA": 4728,
+      "boardB": 2816254725,
+      "track": "Interlagos GP",
+      "score": 103063,
+      "time": "01:43.063",
+      "isNew": true,
+      "deltaMs": null,
+      "delta": "NEW",
+      "challengeEligible": false,
+      "scopes": [
+        "king"
+      ],
+      "oldWorldRank": null,
+      "newWorldRank": 97,
+      "worldJump": "97",
+      "worldColor": "",
+      "timeColor": "blue",
+      "kingFriendJump": "11",
+      "kingFriendColor": "",
+      "challengeFriendJump": "—",
+      "challengeFriendColor": "",
+      "friendJump": "11",
+      "friendColor": "",
+      "oldFriendRank": null,
+      "newFriendRank": 11,
+      "frozen": true,
+      "historySource": "snapshot-delta",
+      "impactEvent": true,
+      "eventType": "NEW",
+      "displaySemanticColor": "purple",
+      "displayDelta": "NEW",
+      "displayFriendColor": "purple",
+      "displayTimeColor": "blue"
+    },
+    {
+      "timestamp": "2026-12-17T17:09:32+01:00",
+      "challengeId": 11,
+      "driver": "pancar LBC",
+      "steamId": "76561198012880510",
+      "vehicleHash": 1368036017,
+      "vehicle": "BMW M1 Procar",
+      "vehicleClass": "Procar",
+      "vehicleDlc": false,
+      "vehicleDlcName": "",
+      "board": "cars2_autoevent_4702_2816254725_0_0",
+      "boardA": 4702,
+      "boardB": 2816254725,
+      "track": "Interlagos GP",
+      "score": 106007,
+      "time": "01:46.007",
+      "isNew": true,
+      "deltaMs": null,
+      "delta": "NEW",
+      "challengeEligible": false,
+      "scopes": [
+        "king"
+      ],
+      "oldWorldRank": null,
+      "newWorldRank": 269,
+      "worldJump": "269",
+      "worldColor": "",
+      "timeColor": "blue",
+      "kingFriendJump": "14",
+      "kingFriendColor": "",
+      "challengeFriendJump": "—",
+      "challengeFriendColor": "",
+      "friendJump": "14",
+      "friendColor": "",
+      "oldFriendRank": null,
+      "newFriendRank": 14,
+      "frozen": true,
+      "historySource": "snapshot-delta",
+      "impactEvent": true,
+      "eventType": "NEW",
+      "displaySemanticColor": "purple",
+      "displayDelta": "NEW",
+      "displayFriendColor": "purple",
+      "displayTimeColor": "blue"
+    },
+    {
+      "timestamp": "2026-12-17T17:09:32+01:00",
+      "challengeId": 11,
+      "driver": "pancar LBC",
+      "steamId": "76561198012880510",
+      "vehicleHash": 1818602836,
+      "vehicle": "MINI Cooper JCW",
+      "vehicleClass": "MiniChallenge",
+      "vehicleDlc": false,
+      "vehicleDlcName": "",
+      "board": "cars2_autoevent_4700_2816254725_0_0",
+      "boardA": 4700,
+      "boardB": 2816254725,
+      "track": "Interlagos GP",
+      "score": 107703,
+      "time": "01:47.703",
+      "isNew": true,
+      "deltaMs": null,
+      "delta": "NEW",
+      "challengeEligible": false,
+      "scopes": [
+        "king"
+      ],
+      "oldWorldRank": null,
+      "newWorldRank": 681,
+      "worldJump": "681",
+      "worldColor": "",
+      "timeColor": "blue",
+      "kingFriendJump": "16",
+      "kingFriendColor": "",
+      "challengeFriendJump": "—",
+      "challengeFriendColor": "",
+      "friendJump": "16",
+      "friendColor": "",
+      "oldFriendRank": null,
+      "newFriendRank": 16,
+      "frozen": true,
+      "historySource": "snapshot-delta",
+      "impactEvent": true,
+      "eventType": "NEW",
+      "displaySemanticColor": "purple",
+      "displayDelta": "NEW",
+      "displayFriendColor": "purple",
+      "displayTimeColor": "blue"
+    },
+    {
+      "timestamp": "2026-12-17T17:09:32+01:00",
+      "challengeId": 14,
+      "driver": "pancar LBC",
+      "steamId": "76561198012880510",
+      "vehicleHash": -615502661,
+      "vehicle": "Aston Martin Valkyrie",
+      "vehicleClass": "Hypercars",
+      "vehicleDlc": true,
+      "vehicleDlcName": "Supercars Pt.2",
+      "board": "cars2_autoevent_528_2355862379_0_0",
+      "boardA": 528,
+      "boardB": 2355862379,
+      "track": "Azure Circuit 2021",
+      "score": 114239,
+      "time": "01:54.239",
+      "isNew": true,
+      "deltaMs": null,
+      "delta": "NEW",
+      "challengeEligible": false,
+      "scopes": [
+        "king"
+      ],
+      "oldWorldRank": null,
+      "newWorldRank": 50,
+      "worldJump": "50",
+      "worldColor": "",
+      "timeColor": "blue",
+      "kingFriendJump": "14",
+      "kingFriendColor": "",
+      "challengeFriendJump": "—",
+      "challengeFriendColor": "",
+      "friendJump": "14",
+      "friendColor": "",
+      "oldFriendRank": null,
+      "newFriendRank": 14,
+      "frozen": true,
+      "historySource": "snapshot-delta",
+      "impactEvent": true,
+      "eventType": "NEW",
+      "displaySemanticColor": "purple",
+      "displayDelta": "NEW",
+      "displayFriendColor": "purple",
+      "displayTimeColor": "blue"
+    },
+    {
+      "timestamp": "2026-12-17T17:09:32+01:00",
+      "challengeId": 24,
+      "driver": "pancar LBC",
+      "steamId": "76561198012880510",
+      "vehicleHash": -751207847,
+      "vehicle": "Ginetta G40 Cup",
+      "vehicleClass": "G40Cup",
+      "vehicleDlc": false,
+      "vehicleDlcName": "",
+      "board": "cars2_autoevent_360_2111076703_0_0",
+      "boardA": 360,
+      "boardB": 2111076703,
+      "track": "Autódromo Yahuarcocha",
+      "score": 108937,
+      "time": "01:48.937",
+      "isNew": true,
+      "deltaMs": null,
+      "delta": "NEW",
+      "challengeEligible": false,
+      "scopes": [
+        "king"
+      ],
+      "oldWorldRank": null,
+      "newWorldRank": 205,
+      "worldJump": "205",
+      "worldColor": "",
+      "timeColor": "blue",
+      "kingFriendJump": "14",
+      "kingFriendColor": "",
+      "challengeFriendJump": "—",
+      "challengeFriendColor": "",
+      "friendJump": "14",
+      "friendColor": "",
+      "oldFriendRank": null,
+      "newFriendRank": 14,
+      "frozen": true,
+      "historySource": "snapshot-delta",
+      "impactEvent": true,
+      "eventType": "NEW",
+      "displaySemanticColor": "purple",
+      "displayDelta": "NEW",
+      "displayFriendColor": "purple",
+      "displayTimeColor": "blue"
+    },
+    {
       "timestamp": "2026-12-17T17:06:48+01:00",
       "challengeId": 1,
       "driver": "dr.slimm",
@@ -56156,178 +57426,45 @@
       "displayDelta": "-6.306",
       "displayFriendColor": "green",
       "displayTimeColor": "blue"
-    },
+    }
+  ],
+  "last20": [
     {
-      "timestamp": "2026-11-15T11:38:35+01:00",
-      "challengeId": 14,
+      "timestamp": "2026-12-17T17:09:32+01:00",
+      "challengeId": 11,
       "driver": "pancar LBC",
       "steamId": "76561198012880510",
-      "vehicleHash": -1542441995,
-      "vehicle": "Formula Ultimate Hybrid Gen3",
-      "vehicleClass": "F-Ultimate_Gen3",
-      "vehicleDlc": false,
-      "vehicleDlcName": "",
-      "board": "cars2_autoevent_12657_2355862379_0_0",
-      "boardA": 12657,
-      "boardB": 2355862379,
-      "track": "14",
-      "score": 76681,
-      "time": "01:16.681",
-      "isNew": false,
-      "deltaMs": -1718,
-      "delta": "-1.718",
+      "vehicleHash": 1025465700,
+      "vehicle": "Maserati GT2 Stradale",
+      "vehicleClass": "Supercars",
+      "vehicleDlc": true,
+      "vehicleDlcName": "Supercars Pt.2",
+      "board": "cars2_autoevent_4728_2816254725_0_0",
+      "boardA": 4728,
+      "boardB": 2816254725,
+      "track": "Interlagos GP",
+      "score": 103063,
+      "time": "01:43.063",
+      "isNew": true,
+      "deltaMs": null,
+      "delta": "NEW",
       "challengeEligible": false,
       "scopes": [
         "king"
       ],
-      "oldWorldRank": 1210,
-      "newWorldRank": 912,
-      "worldJump": "1210→912",
-      "worldColor": "green",
+      "oldWorldRank": null,
+      "newWorldRank": 97,
+      "worldJump": "97",
+      "worldColor": "",
       "timeColor": "blue",
-      "kingFriendJump": "1",
+      "kingFriendJump": "11",
       "kingFriendColor": "",
       "challengeFriendJump": "—",
       "challengeFriendColor": "",
-      "friendJump": "1",
-      "friendColor": "",
-      "oldFriendRank": 1,
-      "newFriendRank": 1,
-      "frozen": true,
-      "historySource": "snapshot-delta",
-      "impactEvent": true,
-      "eventType": "RANK_UP",
-      "displaySemanticColor": "green",
-      "displayDelta": "-1.718",
-      "displayFriendColor": "green",
-      "displayTimeColor": "blue"
-    },
-    {
-      "timestamp": "2026-11-15T08:56:13+01:00",
-      "challengeId": 2,
-      "driver": "pancar LBC",
-      "steamId": "76561198012880510",
-      "vehicleHash": 1947909519,
-      "vehicle": "Formula Ultimate Hybrid Gen3",
-      "vehicleClass": "F-Ultimate_Gen3",
-      "vehicleDlc": false,
-      "vehicleDlcName": "",
-      "board": "cars2_autoevent_12843_884472481_0_0",
-      "boardA": 12843,
-      "boardB": 884472481,
-      "track": "Nordschleife",
-      "score": 330101,
-      "time": "05:30.101",
-      "isNew": true,
-      "deltaMs": null,
-      "delta": "NEW",
-      "challengeEligible": false,
-      "scopes": [
-        "king"
-      ],
-      "oldWorldRank": null,
-      "newWorldRank": 385,
-      "worldJump": "385",
-      "worldColor": "",
-      "timeColor": "gold",
-      "kingFriendJump": "1",
-      "kingFriendColor": "gold",
-      "challengeFriendJump": "—",
-      "challengeFriendColor": "",
-      "friendJump": "1",
-      "friendColor": "gold",
-      "oldFriendRank": null,
-      "newFriendRank": 1,
-      "frozen": true,
-      "historySource": "snapshot-delta",
-      "impactEvent": true,
-      "eventType": "NEW",
-      "displaySemanticColor": "purple",
-      "displayDelta": "NEW",
-      "displayFriendColor": "gold",
-      "displayTimeColor": "gold"
-    },
-    {
-      "timestamp": "2026-11-14T23:28:06+01:00",
-      "challengeId": 25,
-      "driver": "pancar LBC",
-      "steamId": "76561198012880510",
-      "vehicleHash": 162807766,
-      "vehicle": "Vehicle 162807766",
-      "vehicleClass": "",
-      "vehicleDlc": false,
-      "vehicleDlcName": "",
-      "board": "cars2_autoevent_11490_1910889511_0_0",
-      "boardA": 11490,
-      "boardB": 1910889511,
-      "track": "25",
-      "score": 71679,
-      "time": "01:11.679",
-      "isNew": true,
-      "deltaMs": null,
-      "delta": "NEW",
-      "challengeEligible": false,
-      "scopes": [
-        "king"
-      ],
-      "oldWorldRank": null,
-      "newWorldRank": 4,
-      "worldJump": "4",
-      "worldColor": "",
-      "timeColor": "gold",
-      "kingFriendJump": "1",
-      "kingFriendColor": "gold",
-      "challengeFriendJump": "—",
-      "challengeFriendColor": "",
-      "friendJump": "1",
-      "friendColor": "gold",
-      "oldFriendRank": null,
-      "newFriendRank": 1,
-      "frozen": true,
-      "historySource": "snapshot-delta",
-      "impactEvent": true,
-      "eventType": "NEW",
-      "displaySemanticColor": "purple",
-      "displayDelta": "NEW",
-      "displayFriendColor": "gold",
-      "displayTimeColor": "gold"
-    },
-    {
-      "timestamp": "2026-11-14T23:28:06+01:00",
-      "challengeId": 25,
-      "driver": "pancar LBC",
-      "steamId": "76561198012880510",
-      "vehicleHash": 802736208,
-      "vehicle": "Roco 001",
-      "vehicleClass": "P3",
-      "vehicleDlc": false,
-      "vehicleDlcName": "",
-      "board": "cars2_autoevent_1536_1910889511_0_0",
-      "boardA": 1536,
-      "boardB": 1910889511,
-      "track": "25",
-      "score": 87140,
-      "time": "01:27.140",
-      "isNew": true,
-      "deltaMs": null,
-      "delta": "NEW",
-      "challengeEligible": false,
-      "scopes": [
-        "king"
-      ],
-      "oldWorldRank": null,
-      "newWorldRank": 54,
-      "worldJump": "54",
-      "worldColor": "",
-      "timeColor": "blue",
-      "kingFriendJump": "5",
-      "kingFriendColor": "",
-      "challengeFriendJump": "—",
-      "challengeFriendColor": "",
-      "friendJump": "5",
+      "friendJump": "11",
       "friendColor": "",
       "oldFriendRank": null,
-      "newFriendRank": 5,
+      "newFriendRank": 11,
       "frozen": true,
       "historySource": "snapshot-delta",
       "impactEvent": true,
@@ -56338,21 +57475,21 @@
       "displayTimeColor": "blue"
     },
     {
-      "timestamp": "2026-11-14T22:51:42+01:00",
-      "challengeId": 1,
+      "timestamp": "2026-12-17T17:09:32+01:00",
+      "challengeId": 11,
       "driver": "pancar LBC",
       "steamId": "76561198012880510",
-      "vehicleHash": 247012445,
-      "vehicle": "Formula Ultimate Hybrid Gen3 2026",
-      "vehicleClass": "Formula Ultimate Hybrid Gen3",
+      "vehicleHash": 1368036017,
+      "vehicle": "BMW M1 Procar",
+      "vehicleClass": "Procar",
       "vehicleDlc": false,
       "vehicleDlcName": "",
-      "board": "cars2_autoevent_12835_612695202_0_0",
-      "boardA": 12835,
-      "boardB": 612695202,
-      "track": "Monza",
-      "score": 110140,
-      "time": "01:50.140",
+      "board": "cars2_autoevent_4702_2816254725_0_0",
+      "boardA": 4702,
+      "boardB": 2816254725,
+      "track": "Interlagos GP",
+      "score": 106007,
+      "time": "01:46.007",
       "isNew": true,
       "deltaMs": null,
       "delta": "NEW",
@@ -56361,29 +57498,162 @@
         "king"
       ],
       "oldWorldRank": null,
-      "newWorldRank": 22,
-      "worldJump": "22",
+      "newWorldRank": 269,
+      "worldJump": "269",
       "worldColor": "",
-      "timeColor": "gold",
-      "kingFriendJump": "1",
-      "kingFriendColor": "gold",
+      "timeColor": "blue",
+      "kingFriendJump": "14",
+      "kingFriendColor": "",
       "challengeFriendJump": "—",
       "challengeFriendColor": "",
-      "friendJump": "1",
-      "friendColor": "gold",
+      "friendJump": "14",
+      "friendColor": "",
       "oldFriendRank": null,
-      "newFriendRank": 1,
+      "newFriendRank": 14,
       "frozen": true,
       "historySource": "snapshot-delta",
       "impactEvent": true,
       "eventType": "NEW",
       "displaySemanticColor": "purple",
       "displayDelta": "NEW",
-      "displayFriendColor": "gold",
-      "displayTimeColor": "gold"
-    }
-  ],
-  "last20": [
+      "displayFriendColor": "purple",
+      "displayTimeColor": "blue"
+    },
+    {
+      "timestamp": "2026-12-17T17:09:32+01:00",
+      "challengeId": 11,
+      "driver": "pancar LBC",
+      "steamId": "76561198012880510",
+      "vehicleHash": 1818602836,
+      "vehicle": "MINI Cooper JCW",
+      "vehicleClass": "MiniChallenge",
+      "vehicleDlc": false,
+      "vehicleDlcName": "",
+      "board": "cars2_autoevent_4700_2816254725_0_0",
+      "boardA": 4700,
+      "boardB": 2816254725,
+      "track": "Interlagos GP",
+      "score": 107703,
+      "time": "01:47.703",
+      "isNew": true,
+      "deltaMs": null,
+      "delta": "NEW",
+      "challengeEligible": false,
+      "scopes": [
+        "king"
+      ],
+      "oldWorldRank": null,
+      "newWorldRank": 681,
+      "worldJump": "681",
+      "worldColor": "",
+      "timeColor": "blue",
+      "kingFriendJump": "16",
+      "kingFriendColor": "",
+      "challengeFriendJump": "—",
+      "challengeFriendColor": "",
+      "friendJump": "16",
+      "friendColor": "",
+      "oldFriendRank": null,
+      "newFriendRank": 16,
+      "frozen": true,
+      "historySource": "snapshot-delta",
+      "impactEvent": true,
+      "eventType": "NEW",
+      "displaySemanticColor": "purple",
+      "displayDelta": "NEW",
+      "displayFriendColor": "purple",
+      "displayTimeColor": "blue"
+    },
+    {
+      "timestamp": "2026-12-17T17:09:32+01:00",
+      "challengeId": 14,
+      "driver": "pancar LBC",
+      "steamId": "76561198012880510",
+      "vehicleHash": -615502661,
+      "vehicle": "Aston Martin Valkyrie",
+      "vehicleClass": "Hypercars",
+      "vehicleDlc": true,
+      "vehicleDlcName": "Supercars Pt.2",
+      "board": "cars2_autoevent_528_2355862379_0_0",
+      "boardA": 528,
+      "boardB": 2355862379,
+      "track": "Azure Circuit 2021",
+      "score": 114239,
+      "time": "01:54.239",
+      "isNew": true,
+      "deltaMs": null,
+      "delta": "NEW",
+      "challengeEligible": false,
+      "scopes": [
+        "king"
+      ],
+      "oldWorldRank": null,
+      "newWorldRank": 50,
+      "worldJump": "50",
+      "worldColor": "",
+      "timeColor": "blue",
+      "kingFriendJump": "14",
+      "kingFriendColor": "",
+      "challengeFriendJump": "—",
+      "challengeFriendColor": "",
+      "friendJump": "14",
+      "friendColor": "",
+      "oldFriendRank": null,
+      "newFriendRank": 14,
+      "frozen": true,
+      "historySource": "snapshot-delta",
+      "impactEvent": true,
+      "eventType": "NEW",
+      "displaySemanticColor": "purple",
+      "displayDelta": "NEW",
+      "displayFriendColor": "purple",
+      "displayTimeColor": "blue"
+    },
+    {
+      "timestamp": "2026-12-17T17:09:32+01:00",
+      "challengeId": 24,
+      "driver": "pancar LBC",
+      "steamId": "76561198012880510",
+      "vehicleHash": -751207847,
+      "vehicle": "Ginetta G40 Cup",
+      "vehicleClass": "G40Cup",
+      "vehicleDlc": false,
+      "vehicleDlcName": "",
+      "board": "cars2_autoevent_360_2111076703_0_0",
+      "boardA": 360,
+      "boardB": 2111076703,
+      "track": "Autódromo Yahuarcocha",
+      "score": 108937,
+      "time": "01:48.937",
+      "isNew": true,
+      "deltaMs": null,
+      "delta": "NEW",
+      "challengeEligible": false,
+      "scopes": [
+        "king"
+      ],
+      "oldWorldRank": null,
+      "newWorldRank": 205,
+      "worldJump": "205",
+      "worldColor": "",
+      "timeColor": "blue",
+      "kingFriendJump": "14",
+      "kingFriendColor": "",
+      "challengeFriendJump": "—",
+      "challengeFriendColor": "",
+      "friendJump": "14",
+      "friendColor": "",
+      "oldFriendRank": null,
+      "newFriendRank": 14,
+      "frozen": true,
+      "historySource": "snapshot-delta",
+      "impactEvent": true,
+      "eventType": "NEW",
+      "displaySemanticColor": "purple",
+      "displayDelta": "NEW",
+      "displayFriendColor": "purple",
+      "displayTimeColor": "blue"
+    },
     {
       "timestamp": "2026-12-17T17:06:48+01:00",
       "challengeId": 1,
@@ -57059,245 +58329,20 @@
       "displayDelta": "-0.518",
       "displayFriendColor": "gold",
       "displayTimeColor": "gold"
-    },
-    {
-      "timestamp": "2026-11-14T13:52:51+01:00",
-      "challengeId": 11,
-      "driver": "Acce",
-      "steamId": "76561198276152161",
-      "vehicleHash": 1947909519,
-      "vehicle": "Formula Ultimate Hybrid Gen3",
-      "vehicleClass": "F-Ultimate_Gen3",
-      "vehicleDlc": false,
-      "vehicleDlcName": "",
-      "board": "cars2_autoevent_12773_2816254725_0_0",
-      "boardA": 12773,
-      "boardB": 2816254725,
-      "track": "11",
-      "score": 69820,
-      "time": "01:09.820",
-      "isNew": false,
-      "deltaMs": -160,
-      "delta": "-0.160",
-      "challengeEligible": false,
-      "scopes": [
-        "king"
-      ],
-      "oldWorldRank": 1454,
-      "newWorldRank": 1312,
-      "worldJump": "1454→1312",
-      "worldColor": "green",
-      "timeColor": "blue",
-      "kingFriendJump": "2",
-      "kingFriendColor": "",
-      "challengeFriendJump": "—",
-      "challengeFriendColor": "",
-      "friendJump": "2",
-      "friendColor": "",
-      "oldFriendRank": 2,
-      "newFriendRank": 2,
-      "frozen": true,
-      "historySource": "snapshot-delta",
-      "impactEvent": true,
-      "eventType": "RANK_UP",
-      "displaySemanticColor": "green",
-      "displayDelta": "-0.160",
-      "displayFriendColor": "green",
-      "displayTimeColor": "blue"
-    },
-    {
-      "timestamp": "2026-11-14T13:41:49+01:00",
-      "challengeId": 11,
-      "driver": "pancar LBC",
-      "steamId": "76561198012880510",
-      "vehicleHash": 1947909519,
-      "vehicle": "Formula Ultimate Hybrid Gen3",
-      "vehicleClass": "F-Ultimate_Gen3",
-      "vehicleDlc": false,
-      "vehicleDlcName": "",
-      "board": "cars2_autoevent_12773_2816254725_0_0",
-      "boardA": 12773,
-      "boardB": 2816254725,
-      "track": "11",
-      "score": 69777,
-      "time": "01:09.777",
-      "isNew": false,
-      "deltaMs": -500,
-      "delta": "-0.500",
-      "challengeEligible": false,
-      "scopes": [
-        "king"
-      ],
-      "oldWorldRank": 1674,
-      "newWorldRank": 1255,
-      "worldJump": "1674→1255",
-      "worldColor": "green",
-      "timeColor": "gold",
-      "kingFriendJump": "2→1",
-      "kingFriendColor": "gold",
-      "challengeFriendJump": "—",
-      "challengeFriendColor": "",
-      "friendJump": "2→1",
-      "friendColor": "gold",
-      "oldFriendRank": 2,
-      "newFriendRank": 1,
-      "frozen": true,
-      "historySource": "snapshot-delta",
-      "impactEvent": true,
-      "eventType": "RANK_UP",
-      "displaySemanticColor": "green",
-      "displayDelta": "-0.500",
-      "displayFriendColor": "gold",
-      "displayTimeColor": "gold"
-    },
-    {
-      "timestamp": "2026-11-14T13:21:25+01:00",
-      "challengeId": 11,
-      "driver": "dr.slimm",
-      "steamId": "76561198089049981",
-      "vehicleHash": 1947909519,
-      "vehicle": "Formula Ultimate Hybrid Gen3",
-      "vehicleClass": "F-Ultimate_Gen3",
-      "vehicleDlc": false,
-      "vehicleDlcName": "",
-      "board": "cars2_autoevent_12773_2816254725_0_0",
-      "boardA": 12773,
-      "boardB": 2816254725,
-      "track": "11",
-      "score": 70280,
-      "time": "01:10.280",
-      "isNew": false,
-      "deltaMs": -223,
-      "delta": "-0.223",
-      "challengeEligible": false,
-      "scopes": [
-        "king"
-      ],
-      "oldWorldRank": 1945,
-      "newWorldRank": 1734,
-      "worldJump": "1945→1734",
-      "worldColor": "green",
-      "timeColor": "blue",
-      "kingFriendJump": "3",
-      "kingFriendColor": "",
-      "challengeFriendJump": "—",
-      "challengeFriendColor": "",
-      "friendJump": "3",
-      "friendColor": "",
-      "oldFriendRank": 3,
-      "newFriendRank": 3,
-      "frozen": true,
-      "historySource": "snapshot-delta",
-      "impactEvent": true,
-      "eventType": "RANK_UP",
-      "displaySemanticColor": "green",
-      "displayDelta": "-0.223",
-      "displayFriendColor": "green",
-      "displayTimeColor": "blue"
-    },
-    {
-      "timestamp": "2026-11-14T12:42:46+01:00",
-      "challengeId": 11,
-      "driver": "Acce",
-      "steamId": "76561198276152161",
-      "vehicleHash": 1947909519,
-      "vehicle": "Formula Ultimate Hybrid Gen3",
-      "vehicleClass": "F-Ultimate_Gen3",
-      "vehicleDlc": false,
-      "vehicleDlcName": "",
-      "board": "cars2_autoevent_12773_2816254725_0_0",
-      "boardA": 12773,
-      "boardB": 2816254725,
-      "track": "11",
-      "score": 69980,
-      "time": "01:09.980",
-      "isNew": false,
-      "deltaMs": -181,
-      "delta": "-0.181",
-      "challengeEligible": false,
-      "scopes": [
-        "king"
-      ],
-      "oldWorldRank": 1620,
-      "newWorldRank": 1454,
-      "worldJump": "1620→1454",
-      "worldColor": "green",
-      "timeColor": "blue",
-      "kingFriendJump": "1",
-      "kingFriendColor": "",
-      "challengeFriendJump": "—",
-      "challengeFriendColor": "",
-      "friendJump": "1",
-      "friendColor": "",
-      "oldFriendRank": 1,
-      "newFriendRank": 1,
-      "frozen": true,
-      "historySource": "snapshot-delta",
-      "impactEvent": true,
-      "eventType": "RANK_UP",
-      "displaySemanticColor": "green",
-      "displayDelta": "-0.181",
-      "displayFriendColor": "green",
-      "displayTimeColor": "blue"
-    },
-    {
-      "timestamp": "2026-11-14T12:41:29+01:00",
-      "challengeId": 17,
-      "driver": "pancar LBC",
-      "steamId": "76561198012880510",
-      "vehicleHash": 1327147786,
-      "vehicle": "Aston Martin Vantage GT3 Evo",
-      "vehicleClass": "GT3_Gen2",
-      "vehicleDlc": true,
-      "vehicleDlcName": "Endurance Pack Pt.3",
-      "board": "cars2_autoevent_12506_399001429_0_0",
-      "boardA": 12506,
-      "boardB": 399001429,
-      "track": "17",
-      "score": 461022,
-      "time": "07:41.022",
-      "isNew": true,
-      "deltaMs": null,
-      "delta": "NEW",
-      "challengeEligible": false,
-      "scopes": [
-        "king"
-      ],
-      "oldWorldRank": null,
-      "newWorldRank": 32,
-      "worldJump": "32",
-      "worldColor": "",
-      "timeColor": "gold",
-      "kingFriendJump": "1",
-      "kingFriendColor": "gold",
-      "challengeFriendJump": "—",
-      "challengeFriendColor": "",
-      "friendJump": "1",
-      "friendColor": "gold",
-      "oldFriendRank": null,
-      "newFriendRank": 1,
-      "frozen": true,
-      "historySource": "snapshot-delta",
-      "impactEvent": true,
-      "eventType": "NEW",
-      "displaySemanticColor": "purple",
-      "displayDelta": "NEW",
-      "displayFriendColor": "gold",
-      "displayTimeColor": "gold"
     }
   ],
   "collector": {
     "version": "5.5.11",
-    "mode": "ultra",
-    "elapsedSeconds": 96.5,
-    "boardsScanned": 175,
-    "boardsOk": 175,
-    "boardsNotFound": 0,
-    "boardsEmptyFriends": 7,
+    "mode": "catalog",
+    "elapsedSeconds": 609583.0,
+    "boardsScanned": 3538,
+    "boardsOk": 3527,
+    "boardsNotFound": 10,
+    "boardsEmptyFriends": 3354,
     "tracksNeedDiscovery": [],
     "tracksNeedCatalog": [],
-    "rawFriendEntries": 205,
-    "errors": 0,
+    "rawFriendEntries": 210,
+    "errors": 1,
     "catalogVehicles": 282,
     "unknownVehicles": 0
   }
