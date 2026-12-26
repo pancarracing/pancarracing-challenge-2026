@@ -1,6 +1,6 @@
 ﻿{
   "schemaVersion": 3,
-  "updated": "2026-12-26T16:54:43+01:00",
+  "updated": "2026-12-26T17:52:58+01:00",
   "challenges": [
     {
       "id": 1,
@@ -4213,7 +4213,7 @@
           "vehicleId": 1353949246,
           "vehicleClassName": "GT3",
           "vehicleYear": 2016,
-          "rank": 5410,
+          "rank": 5411,
           "score": 96219,
           "time": "01:36.219",
           "board": "cars2_autoevent_4704_2816254725_0_0",
@@ -4852,7 +4852,7 @@
           "vehicleId": 2809649017,
           "vehicleClassName": "Formula V10 Gen3",
           "vehicleYear": 2005,
-          "rank": 383,
+          "rank": 384,
           "score": 110500,
           "time": "01:50.500",
           "board": "cars2_autoevent_19155_775712153_0_0",
@@ -5778,7 +5778,7 @@
           "vehicleId": 2683064653,
           "vehicleClassName": "Formula V10 Gen3",
           "vehicleYear": 2005,
-          "rank": 291,
+          "rank": 292,
           "score": 81899,
           "time": "01:21.899",
           "board": "cars2_autoevent_18033_2355862379_0_0",
@@ -59097,7 +59097,7 @@
   "collector": {
     "version": "5.5.11",
     "mode": "ultra",
-    "elapsedSeconds": 82.8,
+    "elapsedSeconds": 83.3,
     "boardsScanned": 180,
     "boardsOk": 180,
     "boardsNotFound": 0,
