@@ -919,6 +919,50 @@ body {
 .challenge-name .track-detail{font-size:.78em!important;font-weight:650!important;opacity:.96!important;margin-left:7px!important;letter-spacing:.1px!important}
 @media(max-width:650px){.challenge-name .track-detail{font-size:.78em!important;margin-left:6px!important}}
 </style>
+<style id="pancar-columns-20261228">
+/* Tight columns sized to their longest real content. The last track takes the rest of the row:
+   it is the comment column, or empty space while comments are not connected. */
+@media screen{
+.results-head,.driver-row{
+    grid-template-columns:30px 158px 82px 54px 216px 38px 122px minmax(150px,1fr);
+    column-gap:8px;min-width:0
+}
+.history-head,.history-row{
+    grid-template-columns:98px 146px 66px 66px 82px 78px 216px 190px minmax(150px,1fr);
+    column-gap:8px;min-width:0
+}
+.vehicle,.vehicle-class,.driver,.history-driver,.history-vehicle,.history-track{min-width:0;overflow-wrap:anywhere}
+.vehicle-class{letter-spacing:0}
+.history-modal-box{width:min(1340px,100%)}
+}
+@media screen and (max-width:1000px){
+.results,.history-panel{overflow-x:auto}
+.results-head,.driver-row{
+    min-width:690px;grid-template-columns:24px 112px 84px 46px 146px 34px 88px minmax(100px,1fr);
+    column-gap:6px;padding-left:8px;padding-right:8px
+}
+.history-head,.history-row{
+    min-width:860px;grid-template-columns:92px 112px 58px 58px 76px 72px 146px 132px minmax(100px,1fr);
+    column-gap:6px;padding:0 8px
+}
+}
+.comment{min-width:0;color:#e8c766;font:italic 600 12px Arial,sans-serif;overflow-wrap:anywhere}
+.comment-open{
+    display:block;width:100%;min-height:24px;padding:3px 6px;border:1px dashed transparent;border-radius:4px;
+    background:none;color:inherit;font:inherit;text-align:left;cursor:text;overflow-wrap:anywhere
+}
+.comment-open:hover,.comment-open:focus-visible{border-color:#6f5b18;background:#121008}
+.comment-open.empty{color:#4d4d4d;font-weight:400}
+.comment-edit{width:100%;padding:4px 6px;border:1px solid #d4af37;border-radius:4px;background:#101010;color:#fff;font:600 13px Arial,sans-serif}
+.comment-failed .comment-open{border-color:#ef1118}
+@media print{
+.has-comments .results-head,.has-comments .driver-row{grid-template-columns:24px minmax(66px,.7fr) 74px 40px minmax(84px,1fr) 30px 60px minmax(60px,.9fr)!important}
+.has-comments .history-head,.has-comments .history-row{grid-template-columns:74px minmax(54px,.6fr) 40px 42px 56px 54px minmax(70px,.8fr) 62px minmax(56px,.8fr)!important}
+.comment{font-size:8px!important}
+.comment-open{padding:0!important;min-height:0!important}
+.comment-open.empty{visibility:hidden}
+}
+</style>
 </head>
 
 <body>
@@ -1272,6 +1316,97 @@ function canonicalHistoryTrack(event) {
     return event?.track || "";
 }
 
+/* COMMENTS · one shared note per lap, so KING, CHALLENGE and history show the same text.
+   Anyone who opens the web can write or overwrite it. Storage: PANCAR_KOMENTARE.gs. */
+const COMMENTS_URL = "https://script.google.com/macros/s/AKfycbwXFT8fhOiVfi_BMTWFfbO0g1D05WSDgohgn2dfickSEehOOruGt_XH4xJWYPbJ3nT0/exec";
+const COMMENTS_TITLE = "pancar KECY";
+const COMMENT_MAX = 120;
+let comments = {};
+if (COMMENTS_URL) document.documentElement.classList.add("has-comments");
+
+function commentKey(row) {
+    const board = row.boardB ?? String(row.board || "").match(/^cars2_autoevent_\d+_(\d+)_/)?.[1];
+    if (!board || !row.steamId || !row.score) return "";
+    return [board, row.steamId, u32(row.vehicleHash) ?? 0, row.score].join(".");
+}
+function commentButton(key) {
+    const note = comments[key] || "";
+    return `<button type="button" class="comment-open${note ? "" : " empty"}" title="Klikni a napiš, co chceš">${note ? text(note) : "napiš…"}</button>`;
+}
+function commentHead() { return COMMENTS_URL ? `<div>${text(COMMENTS_TITLE)}</div>` : ""; }
+function commentCell(row) {
+    if (!COMMENTS_URL) return "";
+    const key = commentKey(row);
+    return key ? `<div class="comment" data-comment="${text(key)}">${commentButton(key)}</div>` : `<div class="comment"></div>`;
+}
+function refreshComments(onlyKey) {
+    for (const cell of document.querySelectorAll("[data-comment]")) {
+        if (onlyKey && cell.dataset.comment !== onlyKey) continue;
+        if (!cell.querySelector(".comment-edit")) cell.innerHTML = commentButton(cell.dataset.comment);
+    }
+}
+async function loadComments() {
+    if (!COMMENTS_URL) return;
+    try {
+        const response = await fetch(COMMENTS_URL);
+        const data = await response.json();
+        if (!data.ok) throw new Error(data.error);
+        comments = data.comments;
+        refreshComments();
+    } catch (error) { console.warn("Komentáře se nepodařilo načíst", error); }
+}
+async function saveComment(key, note, failed) {
+    try {
+        // text/plain keeps this a simple request; Apps Script does not answer CORS preflight.
+        const response = await fetch(COMMENTS_URL, {method:"POST", headers:{"Content-Type":"text/plain;charset=utf-8"}, body:JSON.stringify({key, note})});
+        const data = await response.json();
+        if (!data.ok) throw new Error(data.error);
+        if (note) comments[key] = note; else delete comments[key];
+        refreshComments(key);
+    } catch (error) { failed(error); }
+}
+function editComment(cell, draft) {
+    const key = cell.dataset.comment, before = comments[key] || "";
+    const input = document.createElement("input");
+    input.className = "comment-edit";
+    input.maxLength = COMMENT_MAX;
+    input.value = draft ?? before;
+    input.setAttribute("aria-label", COMMENTS_TITLE);
+    cell.classList.remove("comment-failed");
+    cell.replaceChildren(input);
+    input.focus();
+    let finished = false;
+    const finish = save => {
+        if (finished) return;
+        finished = true;
+        const note = input.value.trim();
+        if (!save || note === before) { cell.innerHTML = commentButton(key); return; }
+        cell.innerHTML = `<button type="button" class="comment-open" disabled>${text(note || "mažu…")}</button>`;
+        saveComment(key, note, () => {
+            cell.innerHTML = `<button type="button" class="comment-open">${text(note)} · NEULOŽENO, klikni a zkus znovu</button>`;
+            cell.classList.add("comment-failed");
+            cell.dataset.draft = note;
+        });
+    };
+    input.addEventListener("keydown", event => {
+        if (event.key === "Enter") finish(true);
+        if (event.key === "Escape") { event.stopPropagation(); finish(false); }
+    });
+    input.addEventListener("blur", () => finish(true));
+}
+document.addEventListener("click", event => {
+    const cell = event.target.closest(".comment-open")?.closest("[data-comment]");
+    if (!cell) return;
+    const draft = cell.dataset.draft;
+    delete cell.dataset.draft;
+    editComment(cell, draft);
+});
+
+function stampText(value) {
+    const m = String(value || "").match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}:\d{2})/);
+    return m ? `${m[3]}.${m[2]}.${m[1]} ${m[4]}` : (value || "—");
+}
+
 function historyTable(events) {
     if (!events || events.length === 0) {
         return `<div class="history-empty">Zatím žádná nová událost.</div>`;
@@ -1308,7 +1443,7 @@ function historyTable(events) {
 
         return `
             <div class="history-row">
-                <div class="history-stamp">${text(event.timestamp || event.detectedAt || "—")}</div>
+                <div class="history-stamp" title="${text(event.timestamp || event.detectedAt || "")}">${text(stampText(event.timestamp || event.detectedAt))}</div>
                 <div class="history-driver">${text(event.driver)}${playerDlcBadge(event.driver,event)}</div>
                 <div class="history-jump ${fixedFriendClass}">${text(friendJump)}</div>
                 <div class="history-delta ${fixedDeltaClass}">${text(deltaTime)}</div>
@@ -1316,6 +1451,7 @@ function historyTable(events) {
                 <div class="history-world ${fixedWorldClass}">${text(worldJump)}</div>
                 <div class="history-vehicle">${text(resolvedVehicle(event).name || event.vehicle || event.vehicleHash || "")}${vehicleDlcBadge(event)}${vehicleRealHtml(resolvedVehicle(event))}</div>
                 <div class="history-track">${text(canonicalHistoryTrack(event))}</div>
+                ${commentCell(event)}
             </div>
         `;
     }).join("");
@@ -1330,6 +1466,7 @@ function historyTable(events) {
             <div>ΔWORLD</div>
             <div>VEHICLE</div>
             <div>TRACK</div>
+            ${commentHead()}
         </div>
         ${rows}
     `;
@@ -1748,6 +1885,7 @@ function resultRowHtml(result,index) {
         ${vehicleHtml}
         <div class="vehicle-year" title="${resolved.yearGuess?'ročník odhadem (~)':'ročník modelu'}">${text(vehicleYearText(resolved))}</div>
         <div class="vehicle-class">${text(cls)}</div>
+        ${commentCell(result)}
     </div>`;
 }
 
@@ -1824,7 +1962,7 @@ function createChallengeCard(challenge) {
             ? `<button class="results-toggle" type="button" data-extra="${results.length - 5}" aria-expanded="false" onclick="toggleTopResults(this)">ROZBALIT DALŠÍCH ${results.length - 5}</button>`
             : "";
         resultsHtml = `<div class="results-head">
-            <div>Pos.</div><div>Driver</div><div>Time</div><div>World</div><div>Vehicle</div><div>Year</div><div>Class</div>
+            <div>Pos.</div><div>Driver</div><div>Time</div><div>World</div><div>Vehicle</div><div>Year</div><div>Class</div>${commentHead()}
         </div>${rows}${more}`;
     }
 
@@ -1931,6 +2069,9 @@ let resultsFetchInFlight=null;
 
 async function loadResults() {
     if(resultsFetchInFlight) return resultsFetchInFlight;
+    // A redraw would throw away a comment that is just being written.
+    if(document.querySelector(".comment-edit")) return;
+    loadComments();
     resultsFetchInFlight=(async()=>{
 
     const challengeList =
