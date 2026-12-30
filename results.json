@@ -1,6 +1,6 @@
 ﻿{
   "schemaVersion": 3,
-  "updated": "2026-12-29T09:55:17+01:00",
+  "updated": "2026-12-30T23:06:08+01:00",
   "challenges": [
     {
       "id": 1,
@@ -1881,10 +1881,6 @@
       "scanMode": "ultra",
       "activeBoards": [
         {
-          "board": "cars2_autoevent_15482_701322116_0_0",
-          "friends": 2
-        },
-        {
           "board": "cars2_autoevent_15475_701322116_0_0",
           "friends": 1
         },
@@ -1909,8 +1905,13 @@
           "friends": 1
         }
       ],
-      "boardErrors": [],
-      "scanStatus": "ok",
+      "boardErrors": [
+        {
+          "board": "cars2_autoevent_15482_701322116_0_0",
+          "status": "find-wait-failed"
+        }
+      ],
+      "scanStatus": "partial",
       "catalogBoards": 100,
       "friendsBoardsChecked": 100,
       "catalogBoardsPending": 0,
@@ -59564,15 +59565,15 @@
   "collector": {
     "version": "5.5.11",
     "mode": "ultra",
-    "elapsedSeconds": 3.8,
+    "elapsedSeconds": 12.2,
     "boardsScanned": 7,
-    "boardsOk": 7,
+    "boardsOk": 6,
     "boardsNotFound": 0,
     "boardsEmptyFriends": 0,
     "tracksNeedDiscovery": [],
     "tracksNeedCatalog": [],
-    "rawFriendEntries": 8,
-    "errors": 0,
+    "rawFriendEntries": 6,
+    "errors": 1,
     "catalogVehicles": 282,
     "unknownVehicles": 0
   }
