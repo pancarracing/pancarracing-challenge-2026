@@ -1,6 +1,6 @@
 ﻿{
   "schemaVersion": 3,
-  "updated": "2026-12-31T10:29:39+01:00",
+  "updated": "2026-12-31T18:34:42+01:00",
   "challenges": [
     {
       "id": 1,
@@ -59564,14 +59564,14 @@
   "collector": {
     "version": "5.5.11",
     "mode": "ultra",
-    "elapsedSeconds": 91.9,
-    "boardsScanned": 180,
-    "boardsOk": 180,
+    "elapsedSeconds": 4.1,
+    "boardsScanned": 7,
+    "boardsOk": 7,
     "boardsNotFound": 0,
-    "boardsEmptyFriends": 7,
+    "boardsEmptyFriends": 0,
     "tracksNeedDiscovery": [],
     "tracksNeedCatalog": [],
-    "rawFriendEntries": 211,
+    "rawFriendEntries": 8,
     "errors": 0,
     "catalogVehicles": 282,
     "unknownVehicles": 0
